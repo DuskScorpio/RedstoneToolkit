@@ -1,13 +1,13 @@
 name = "MoreCulling"
-filename = "moreculling-fabric-26.2-1.8.2.jar"
+filename = "moreculling-fabric-26.2-1.8.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0c84eb55036d82e34b329658c481fd8b84c6f0e1"
+hash = "9627df4b290a29aba43b10c4e93b8d27d8c17c7f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9512066
+file-id = 9885796
 project-id = 630104

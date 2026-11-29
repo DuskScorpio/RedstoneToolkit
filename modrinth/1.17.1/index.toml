@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "54df87078349162daab52dd5e724f483af21c8e4c9ea8371e7afec6713bbbdb5"
+hash = "2d7ebf94a1f85dd6c71339c1bc80d5f276a94442f95659eb0f54e3fc0f457550"
 metafile = true
 
 [[files]]

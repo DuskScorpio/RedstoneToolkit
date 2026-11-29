@@ -1,13 +1,13 @@
 name = "BadOptimizations"
-filename = "BadOptimizations-2.4.1-1.21.11.jar"
+filename = "BadOptimizations-3.0.1-1.21.10-11.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "70fa28d5a7a1fdd61dd804ca6ac411750da1473f"
+hash = "e446f18ea34fe5ac43287fcfd612b4afa77d20c9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7338756
+file-id = 9858857
 project-id = 949555

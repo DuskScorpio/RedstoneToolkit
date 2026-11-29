@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "1c6776f704a796929732da17d6a0c512297f943669a40c93045e0c2efdbb4e3d"
+hash = "f471ea115bb554e32b0061549442e362387c33bc4c04e64ce6c6d14ca12ee34d"
 metafile = true
 
 [[files]]
@@ -312,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "ee002e5d6ad62150afe62bf8a6f254f56630e2ae9d414131f89cf2676664a493"
+hash = "3a6745ae421c81186b4101bd372e01e677e3a0d4074aca283d58e43f34c7aba9"
 metafile = true
 
 [[files]]

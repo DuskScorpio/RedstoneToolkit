@@ -1,16 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+metafile = true
+
+[[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "b6c8a5a52f18cec195c0c30b213eb92afcc45026c22edf3d4f46bbd7b1557f76"
+hash = "c1bf15c45df2a2d469de3a3d1d360ad4e396bcaa9c993a20becafaa8d56bf40d"
 metafile = true
 
 [[files]]
 file = "mods/carpet.pw.toml"
 hash = "f07de6f2993536d2c0062bebc6075aafd87b338ed7a4a3c0449119be6f4f1808"
-metafile = true
-
-[[files]]
-file = "mods/fabric-api.pw.toml"
-hash = "f5cd4d4b5ae5ef370a8e697840cb896a6d7891d14eb54d7e64f83c61f6e73eda"
 metafile = true

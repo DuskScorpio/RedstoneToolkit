@@ -1,6 +1,6 @@
 ## News
 
-- Added 26.4-snapshot-10
+- Added 26.4-pre-2
 
 ## Changes
 
@@ -13,6 +13,8 @@
   - Entity Culling
   - No Chat Reports
   - Sodium Extra
+- 1.20.6-26.2:
+  - BadOptimizations
 - 1.21.1-26.3:
   - Fabric API
   - More Culling
@@ -22,6 +24,7 @@
   - Optimized Block Entities [OBE]
 - 26.1.2-26.3:
   - Concurrent Chunk Management Engine (Fabric)
+  - Sodium
 - 1.21.1:
   - oωo (owo-lib)
 - 26.3:
@@ -30,6 +33,5 @@
   - GugleCarpetAddition
   - Lithium
   - Mod Menu
-  - Sodium
   - Technical Utilities
   - WorldEdit

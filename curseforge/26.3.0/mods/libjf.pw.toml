@@ -1,12 +1,12 @@
 name = "LibJF"
-filename = "libjf-26.3.1.jar.disabled"
+filename = "libjf-26.3.2.jar.disabled"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8da055eec23359d5654445d81fec3189888d9d90"
+hash = "095f5941fd526530f5ad27293198c09f3b17e9ed"
 mode = "metadata:curseforge"
 
 [update.curseforge]
-file-id = 8942158
+file-id = 9825667
 project-id = 482600

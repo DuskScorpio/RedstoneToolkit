@@ -1,13 +1,13 @@
-name = "Optimized Block Entities"
-filename = "obe-26.3-1.2.13.jar"
+name = "Optimized Block Entities [OBE]"
+filename = "obe-26.3-1.2.16.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f2b4c5483d27dd6dce7aed437186d92e7a5c9c49"
+hash = "71b5ca53ed366bbc4122fb972a35faafc973c710"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9703499
+file-id = 9836798
 project-id = 1575743

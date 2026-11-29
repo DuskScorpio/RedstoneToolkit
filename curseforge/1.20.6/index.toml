@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "74d54742e6728ba9afdc259d749bd2b5681c3fdaf5162b957b3808426f71407d"
+hash = "7eb4e4272a4b0ab03ea49c7335f4f990d557d16b8ce77145a0f7fb73ff044f05"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "893c7b2709091d6d9387472c8f121257fb270831edea81e1c4a23e9f44da0e24"
+hash = "c84fa123efb9d5f30d45fbd00b57f79e7318791d779e9f9f48a5bb174308f986"
 metafile = true
 
 [[files]]

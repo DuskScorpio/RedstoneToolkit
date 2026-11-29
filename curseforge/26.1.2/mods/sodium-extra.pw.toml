@@ -1,13 +1,13 @@
 name = "Sodium Extra"
-filename = "sodium-extra-fabric-0.9.5+mc26.1.2.jar"
+filename = "sodium-extra-fabric-0.9.6-beta.1-mc26.1.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "929ddd01f38672c555c02a0d4f061dec758ca539"
+hash = "1b0a1f602edc1c885959451c6fd2d681692c20c1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9324147
+file-id = 9801936
 project-id = 447673

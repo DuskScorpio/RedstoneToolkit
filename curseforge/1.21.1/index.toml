@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "e2f2a6f6ff38054ce8d91a43a20b79ea7b4e84cb924142fb7d2bcfdd95fe5b57"
+hash = "7eb4e4272a4b0ab03ea49c7335f4f990d557d16b8ce77145a0f7fb73ff044f05"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "264d0049d7fd13f56742d33e98bd8dc58e5187213e593cf2bcc43aed67a51dea"
+hash = "ac827a56480d28a8ff7cc822be9468ee639dfb64b62b5e6083dd932f1c05bc60"
 metafile = true
 
 [[files]]
@@ -292,12 +292,12 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "34f37928341779a2885337e2ffaaecdad63199ba993ad1465fe14284d9863181"
+hash = "bd18ff848864e93eb8498d88548ae7f153ea00b869a8edeb71cc089ac2844223"
 metafile = true
 
 [[files]]
 file = "mods/respackopts.pw.toml"
-hash = "520cb30e28f6ab9181a8be2feb6264d93730222d691d861075f6d10ccceacc89"
+hash = "0b8ae7279fa02a815ff52535a33a2b5bc6cb015c5c209cc3b035974068d96c08"
 metafile = true
 
 [[files]]
@@ -312,12 +312,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "5c9c3f4eeaaab5b0d241bb0a8164bd1379d329189baf2effc8bed97398efd72f"
+hash = "9b5610ccf274b1d623347ccb20acf286da6baf8d31d874e9c2f49c94194cdcde"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "eecdec0c9e9071ffbce1d3cbb89b20266941ef850b9391c6012545e5de9b50d1"
+hash = "e455af313d721ab67015d969ad8a3a96248a3a748e449ee3dd47bcab51414a91"
 metafile = true
 
 [[files]]
