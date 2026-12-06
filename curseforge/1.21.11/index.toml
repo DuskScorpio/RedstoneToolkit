@@ -72,12 +72,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "4b7fcc42f74871efcddc38b975a4e8d13dd2b64b5ef88df1001205adb5b2f020"
+hash = "3e44dba8dffc3512bab5bfcac1c34b98578e9a8d090382a72f9fbfe658ef164f"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "5321d13b6ae98db0638cd18d214bc5bfa37b1bd75e42d8df7d417368bbbe8149"
+hash = "05aa342aa86fcb98660e9740e7eda7db6f73f86dcfcef7c0393741cc5ba3e86a"
 metafile = true
 
 [[files]]
@@ -177,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "1c873d4b388d7bdc492eb7dbbdf3f764d55e1ce9ae7e08332ba13ad0dd08a173"
+hash = "77403130498b9ed684a1b91072401843f8952e71d33bc798b4d522d3d5f61615"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Mod Menu"
-filename = "modmenu-20.0.3.jar"
+filename = "modmenu-20.0.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/iRo7AZXf/modmenu-20.0.3.jar"
+url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/6Y7arWuG/modmenu-20.0.4.jar"
 hash-format = "sha512"
-hash = "c8224aa7a460d0c56ccb9978a112e4ad0d3eb17e2796e0c468a2392d220749f4f602838a11b3666145462c26078a879ab8a2fc177aa440f58e189c92a0088d6e"
+hash = "00bb958327190bc82955491e1df1b92ba09c67c79805ef6fd3244f3fdb79570c6110476cf2b916fe44ddb67fae845b31227110059ea24f8acc6e53df9992ccb0"
 
 [update]
 [update.modrinth]
 mod-id = "mOgUt4GM"
-version = "iRo7AZXf"
+version = "6Y7arWuG"

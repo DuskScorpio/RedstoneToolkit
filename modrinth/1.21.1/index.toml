@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "dd56ff2bcc4253d1d70c08333632743fb56cdc4cf5518dc6afc024164633145d"
+hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
 metafile = true
 
 [[files]]
@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "1ed7a6439d9c3cd9bc8e7db6a4362eb710de0f4da90b619f883e99f5765e96c0"
+hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
 
 [[files]]
@@ -352,7 +352,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "ee77600f899dc6ac8e8be1c76d4e5c04adc068b3e871cac73456b27856a52a13"
+hash = "cf0012cc36a705ea6fee37816f91ba25235215fa94cd71b921d02a440f022436"
 metafile = true
 
 [[files]]
@@ -377,7 +377,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6"
+hash = "dc46f3b0f1ab223be83e675fa405f20f643b8fc23aba654d7463b6f7b72b5d3c"
 metafile = true
 
 [[files]]

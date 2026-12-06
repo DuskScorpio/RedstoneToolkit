@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/commandkeys.pw.toml"
-hash = "5848fd0d5e57faf5dec6dc0b1b9e7f784684c299c903230df9b4493884449f7b"
+hash = "ea6634497fa2f5e96c22704ab785b7739e56442eebcff791168590cbc8123e0d"
 metafile = true
 
 [[files]]
@@ -72,12 +72,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "3b615694b633006198041ee97429408f2325e81b63f8d2778188d60204e6b7a1"
+hash = "b9859f470999a15d28746fd5e897f8d6ed0650c6b1b9949669f7f66348f7f369"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "5321d13b6ae98db0638cd18d214bc5bfa37b1bd75e42d8df7d417368bbbe8149"
+hash = "05aa342aa86fcb98660e9740e7eda7db6f73f86dcfcef7c0393741cc5ba3e86a"
 metafile = true
 
 [[files]]
@@ -177,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "e13fc38661fc5123ee32f4206b7d0b8d7cc14eecb920c1eefc223e746e8e37d3"
+hash = "a049f6bbbaa971bcf822366339d722bad9376db6343a42fc8379e05fd4dec3ee"
 metafile = true
 
 [[files]]
@@ -202,7 +202,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "8d26f89685c2e10dccdea7b47addabfde2dd83c4af050141a256944ad903c64f"
+hash = "aaaa96ffac92f80670dedf0b800b802ad87d564127b98b9b82f3e67c44e8920d"
 metafile = true
 
 [[files]]

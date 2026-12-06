@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "8c3eee0d25275b9d572d1ce2c7fb2255474a62d57177c8db09f275085c794550"
+hash = "ebc0a137f904c9e1916f8b4325c221d12415a63c5c73add43851818b1b1a1289"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "5321d13b6ae98db0638cd18d214bc5bfa37b1bd75e42d8df7d417368bbbe8149"
+hash = "05aa342aa86fcb98660e9740e7eda7db6f73f86dcfcef7c0393741cc5ba3e86a"
 metafile = true
 
 [[files]]
@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "bd18ff848864e93eb8498d88548ae7f153ea00b869a8edeb71cc089ac2844223"
+hash = "2acd0fd15e47669dc0c218875f5cb17a5517cf4c8fb6752068e963dfae9b220c"
 metafile = true
 
 [[files]]

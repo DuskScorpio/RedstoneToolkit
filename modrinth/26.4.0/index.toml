@@ -1,16 +1,36 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/badoptimizations.pw.toml"
-hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
-metafile = true
-
-[[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "c1bf15c45df2a2d469de3a3d1d360ad4e396bcaa9c993a20becafaa8d56bf40d"
+hash = "c1c064b4628be1a82fc00b6bce0af5b50bc3fdafca6a431a518e5562322e9db5"
 metafile = true
 
 [[files]]
 file = "mods/carpet.pw.toml"
 hash = "f07de6f2993536d2c0062bebc6075aafd87b338ed7a4a3c0449119be6f4f1808"
+metafile = true
+
+[[files]]
+file = "mods/commandkeys.pw.toml"
+hash = "8bd21083cbe66be292ae52444d1ec088de0605edc210f8f6d9273d0b53f25158"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "811595b47491850ecdd30d7f837b69ded59e4ef426399a0908a4cfba8bb7bcf8"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "0f47db29203253476a3682f6d9ef501ab58252834a73d715459257be60283ad2"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "3dd1622d1e4f7125de5a6e154ba55c8c00c711fd532805db98544bdbd8844c28"
+metafile = true
+
+[[files]]
+file = "mods/obe.pw.toml"
+hash = "bdbec766d99769623de2132a3e5053a0b7be394f7d257e2a4c63029fc06ac4e4"
 metafile = true

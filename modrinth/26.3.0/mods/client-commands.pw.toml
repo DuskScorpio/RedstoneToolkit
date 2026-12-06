@@ -1,13 +1,13 @@
 name = "clientcommands"
-filename = "clientcommands-2.16.4.jar"
+filename = "clientcommands-2.16.5.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7Coz83fv/versions/PciJjRRE/clientcommands-2.16.4.jar"
+url = "https://cdn.modrinth.com/data/7Coz83fv/versions/wtn9V7sf/clientcommands-2.16.5.jar"
 hash-format = "sha512"
-hash = "3be67bf92fc67f32432070e86179f0f81601673de1052b92236f8a94ccecaa37dd47d4fd75fc7be98f16527ea1844a4bb940c2f1d71703bce056a79c36fcd807"
+hash = "cc1d9e865b002b4e1a0089c8e4c2c8a8b2c879c07ef601ec78133701e9655bf521eb9df8e186ffab7bdc3250c0c470563e3b03bf1b4a32cf344de5cf5dcc509a"
 
 [update]
 [update.modrinth]
 mod-id = "7Coz83fv"
-version = "PciJjRRE"
+version = "wtn9V7sf"

@@ -1,13 +1,13 @@
 name = "Fabric Language Kotlin"
-filename = "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar"
+filename = "fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f1d4ab6ecd54d9782521333a87eb50724ecb03e0"
+hash = "0f6486d270a42d8004139b593fee2367756a3b2b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9106173
+file-id = 9968262
 project-id = 308769

@@ -17,12 +17,12 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "fab0f8da4e12ee8f400a8f8a95619dc3aa6881ea0821a25f5cc6f2c77ecacf45"
+hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
 metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "2695839a20844ae97f32c07305248af72abe2d5c1dc4b5a75eae9d60c352f1a8"
+hash = "57b50a8535cdf6fddfe16ed06662db2b88333e5b7f6eb362c67612f7fa24a89e"
 metafile = true
 
 [[files]]
@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "bd3ffcd50e5551be1222fc1d9981ff729fccbd20043e792b89e1b9c45dfeaacf"
+hash = "c8fcfb7195e8167cebe0875b01190f692c1b512095671c0d161fe8c4fd5b63fe"
 metafile = true
 
 [[files]]
@@ -57,17 +57,17 @@ metafile = true
 
 [[files]]
 file = "mods/client-commands.pw.toml"
-hash = "a1a9f08e4e37834e52ea4d63aa1704996a371e775d6d418f10f71b1a35d98f1f"
+hash = "d2e10e1a51db39965ad4f723305e797c03dac1eadb0c281343573248672fb41d"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
 metafile = true
 
 [[files]]
 file = "mods/commandkeys.pw.toml"
-hash = "ad113bf6752d59a8a2d729af73e89722d82ecc2069b117346e35da746323dd5c"
+hash = "76e3e015c821f3c161a1b16ca16bfbadc79caa7284dc395831ad58b65723dcd7"
 metafile = true
 
 [[files]]
@@ -102,12 +102,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -167,7 +167,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "87958f6d2d4d3aea377f92aa66ba54e537e6e0a3fdf630f72322dd44cabb54d4"
+hash = "fe78a426db8254906625783c2b8c943a8346b35fc5f3bb642cfa50aab1edc160"
 metafile = true
 
 [[files]]
@@ -187,7 +187,7 @@ metafile = true
 
 [[files]]
 file = "mods/libjf.pw.toml"
-hash = "51461493d08f1e51c8add9564e197a649f16100a47159239a8a041b0cf57f02a"
+hash = "81af06ad68efafa920a3b90d1664b35b0068bbf6b7a3a40f1aed65aef669f740"
 metafile = true
 
 [[files]]
@@ -197,32 +197,32 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "5f52a5a69d6ea21c65a9df879fb9b334ed2aaf3ddb50bf13c9e2a57cc079a50d"
+hash = "67a212c5c7b988744e1b107e037953e945f9629c90183bcaf0b32f0e1122bf2f"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
+hash = "0f4b5beb0b221fa668c1ba5543c7c2a9abc15a055462a5e0f6099bcce9231444"
 metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "aa19aaf146fb03f895583147e1906b950c9acc2c31a16110d3764401a65a79e1"
+hash = "4bc1401ec00b426192f914b07ffacef5ea6c466da7c9a8520aa9820cc5a517db"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "3cc0adb13783202ba6b53fdfc3a0dfed4b9d0e95c9c186a4796b3530c2d83c13"
+hash = "87fd5535ecca439986738ba91249b94d7a264a28753c5af75ca384f26c4526f8"
 metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "3b3b9e886735bd8d8809954b7da8d1cca5b8186086379f129f0e4183470a7b2b"
+hash = "de91cbe1e4f63c3f240093ac13ad157bad374b1e72707e47175b6843ef276555"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "3feb5af047a7aabdcbae76e59f0c6603c61ef093d19c44f6d3ad76b48272a6dc"
+hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
 metafile = true
 
 [[files]]
@@ -247,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "d0e6400ea192cff26f3c249d39281a9e86dc72f7e0a723dc6f157cc6121228a7"
+hash = "f1571cd239395196f549ea503dda7b563cb48e8e0e63670c64f66773064b460f"
 metafile = true
 
 [[files]]
@@ -287,7 +287,7 @@ metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "1b7005e4c4b2643496489cb1eca97074b419eabc19cf25f7229b55d829da42d0"
+hash = "f1356402f8f0cf5c08ca26d20873899e9d17bb78e44b3839eb5062407baae34a"
 metafile = true
 
 [[files]]
@@ -302,7 +302,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "4efa5c428c12487bd6da07d525fb19af4f33ea3adf9bec94a0dedc8f77a08550"
+hash = "be40d93491c2b11f1445f1f92156b27e6187013f4ff627ce6bc9f4765e45d7dc"
 metafile = true
 
 [[files]]
@@ -332,7 +332,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "c981452e48f756282f7f21dc5794aedbd8c6649fcad471126711a6e8982d50b8"
+hash = "2b098a05f9fc1b9c4ca2eb2ab4488cc76a8214f94ec37792e2a1cb05fa26377c"
 metafile = true
 
 [[files]]
@@ -342,7 +342,7 @@ metafile = true
 
 [[files]]
 file = "mods/viafabricplus.pw.toml"
-hash = "eed863d78f7a4feebd0749be79c0ec6761b081eb1cea0a2dff1dcb8d1754018c"
+hash = "7276b88259930bf85a92cc86b5301551913631e6afcfd7f0857714892ee40440"
 metafile = true
 
 [[files]]

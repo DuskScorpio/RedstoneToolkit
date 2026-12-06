@@ -1,0 +1,13 @@
+name = "Command Keys"
+filename = "commandkeys-fabric-3.105.0-beta.2+26.4-rc-1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/65UyswbY/versions/TMB3Hf2Z/commandkeys-fabric-3.105.0-beta.2%2B26.4-rc-1.jar"
+hash-format = "sha512"
+hash = "98e19c4015614241eeb7c9de17e4a64c9b0c4483474d4d4f2e94eb5e980b8957920296834b6907a7dd76f84171a939e564113f36d51770b7195e1fbd3f57fd17"
+
+[update]
+[update.modrinth]
+mod-id = "65UyswbY"
+version = "TMB3Hf2Z"

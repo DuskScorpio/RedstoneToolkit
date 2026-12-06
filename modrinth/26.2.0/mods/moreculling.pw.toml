@@ -1,13 +1,13 @@
 name = "More Culling"
-filename = "moreculling-fabric-26.2-1.8.2.jar"
+filename = "moreculling-fabric-26.2-1.8.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/51shyZVL/versions/Qc7V2eKG/moreculling-fabric-26.2-1.8.2.jar"
+url = "https://cdn.modrinth.com/data/51shyZVL/versions/raGdCS1A/moreculling-fabric-26.2-1.8.4.jar"
 hash-format = "sha512"
-hash = "7447bc7f269fdfee917ad99fa93d81db86f9b3379c7098e1172fda8a443e09aa4cfd68074a33f57cf40ea7d44135e74882b6b1a1ec9c8a9cd3e0e8d4ca64ca56"
+hash = "a49690837d76a8e5ce715e72f011f6428503553a151cd5faa951ec3563bba5fad21b445c134e7cf965b12707ca936439c8f76011764c67bdbc4c09c66e6c06d1"
 
 [update]
 [update.modrinth]
 mod-id = "51shyZVL"
-version = "Qc7V2eKG"
+version = "raGdCS1A"

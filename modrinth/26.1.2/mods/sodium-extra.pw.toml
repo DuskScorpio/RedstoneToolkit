@@ -1,13 +1,13 @@
 name = "Sodium Extra"
-filename = "sodium-extra-fabric-0.9.5+mc26.1.2.jar"
+filename = "sodium-extra-fabric-0.9.6-beta.1+mc26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/nP6HUWD1/sodium-extra-fabric-0.9.5%2Bmc26.1.2.jar"
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/CuRg5yIG/sodium-extra-fabric-0.9.6-beta.1%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "f7415f9a0ea811c538f3a9d4e1cbbe897f433049184ceee1dcfea4b80f78aa8f8ba1edfa96f5d3fd75fbd40488653b5952288cbff61a6654f5d00732d5a517f2"
+hash = "cd52f5c5831ec60817f2a0df9b41c993b8faf005be6227f3fcc3ce3d4f02895dfb5235a3ba2c48a787a708d3508306c7f904601bd366effe7cea94c5ca39e02e"
 
 [update]
 [update.modrinth]
 mod-id = "PtjYWJkn"
-version = "nP6HUWD1"
+version = "CuRg5yIG"

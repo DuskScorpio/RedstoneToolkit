@@ -1,13 +1,13 @@
 name = "Mod Menu"
-filename = "modmenu-21.0.1.jar"
+filename = "modmenu-21.0.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "884ab621735264187ccbfc87017cf55bb54d47ee"
+hash = "6c28c979161e173bf4225acf61c9d67813e02402"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9572671
+file-id = 9927056
 project-id = 308702

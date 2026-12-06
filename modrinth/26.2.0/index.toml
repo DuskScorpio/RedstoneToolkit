@@ -72,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/commandkeys.pw.toml"
-hash = "d357eaec30d1d47474f3542f65993c9c1d57e855042c964ea3b94e440af4a768"
+hash = "dca208486eecd83ff7c01ee4316ad8565594e912681633b99c67033fa85a0f10"
 metafile = true
 
 [[files]]
@@ -107,12 +107,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "af4c96fcc59bec634f457bf7693496f203ceaac28a180e84a73c488a1a2895cb"
+hash = "2fff689788e2214c897176418515f2aa832e4ea93dcd09d7947aa1072318db48"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -202,7 +202,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "737265495e3e1727d41d80ae57acbd8839e243331f0d2057a77433088e66c028"
+hash = "4763066891f00e7c02faeebd8d3de29baa23722172b803ad79388de38dd26acb"
 metafile = true
 
 [[files]]
@@ -212,27 +212,27 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "7acf0e421b5d19448fb1572d10c481760a6ffe68f452b074b1fc8c993ce1556b"
+hash = "10f3bfa92d416f4f77439d7af96fb31c6aeab0a97b13ee2a348099d2227c9bf5"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "c4e9775beb3fa4a3e9db0a53881eb531bafd39580a786d200e5ff18da2b69409"
+hash = "ab25768dd9da1e23216571f91236d10246219e276ba8712aa6eeabcef3a5349f"
 metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "0ea4ca54ca588caf91a5223b5056e12359a532ec27fd4a22f4962e7d1ee6ce21"
+hash = "a51a02c215775a8222b2f97a95702a4d9168b7104f20c270ae67bbada1e0d77a"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "dc9906e45919f5b3a31e3d5582cd97bdd7534f56c2a5e730b9de41875a97e1eb"
+hash = "de2e007576747627a7e7e0ca501dad4918da90b1f817466171a61ee42b05bfa0"
 metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
-hash = "1af972224a9b637190ab7da2ebe70efb195b12c7ab644116803a4f23980435f1"
+hash = "b0cef2e629e1304d1843cf2bb48c08cacf7beb1d18f28e02cb7f18507516446c"
 metafile = true
 
 [[files]]
@@ -252,7 +252,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "8ad435e4217e7e6cee9cca8a0aaf1942a44c38946aa7532d81578ba224b1f88f"
+hash = "a277e7f7d087a1bf03ddce54963ba9bc341c5fc588b9c6b10a3f2cc3ee2be2c0"
 metafile = true
 
 [[files]]
@@ -347,7 +347,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "84a1ee4078568898046061003cc26c78d65ad8466dd4ea77de2582eede127135"
+hash = "0077cf5910e4be3ba3e31425c490c67678b20bc2ca11f2f2e5aaf2279a45edd4"
 metafile = true
 
 [[files]]

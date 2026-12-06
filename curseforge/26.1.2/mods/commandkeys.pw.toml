@@ -1,13 +1,13 @@
 name = "Command Keys"
-filename = "commandkeys-fabric-3.102.5+26.1.2.jar"
+filename = "commandkeys-fabric-3.102.6-26.1.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c4036d7123f75b0a2300b9d431e4b93c4bdc18a5"
+hash = "f730df98128969bb7ec341d38c78bc87b24924cc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9106929
+file-id = 10048284
 project-id = 873388
