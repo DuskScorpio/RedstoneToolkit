@@ -1,13 +1,13 @@
 name = "spark"
-filename = "spark-1.10.187-fabric.jar"
+filename = "spark-1.10.199-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0940b4089affdfca37d6b6d0ea5ecae4dbd8fe98"
+hash = "2c95e04736646da11e6283335e1272a4e63507c9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8918571
+file-id = 10143612
 project-id = 361579

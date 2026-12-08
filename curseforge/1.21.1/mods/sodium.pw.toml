@@ -1,13 +1,13 @@
 name = "Sodium"
-filename = "sodium-fabric-0.8.14-beta.3-mc1.21.1.jar"
+filename = "sodium-fabric-0.8.15-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1291977c6adf83781e8580c6bb7315e0322d7064"
+hash = "b3010f80fdc0d2b152bdf8185a614b55a910a455"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9877477
+file-id = 10139634
 project-id = 394468

@@ -1,6 +1,61 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/c2me.pw.toml"
+hash = "6441fe4ce5257e9909990cf09bddb4ae490fe888101f13e8b1b9b85cb590d2e2"
+metafile = true
+
+[[files]]
 file = "mods/carpet.pw.toml"
 hash = "f07de6f2993536d2c0062bebc6075aafd87b338ed7a4a3c0449119be6f4f1808"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "4165433f8d4dc4dd92fd2f7a08c2614e2e6cc10cddcbd10ec268e2778315f76b"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "9712dfeaffaecd1e12dcf23a6e6a1ad5517032f44a81d9be3667f2ee1017741e"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "05aa342aa86fcb98660e9740e7eda7db6f73f86dcfcef7c0393741cc5ba3e86a"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "828f0cbc58745f4a1dd2dc5b6578a1f21008e7481eed32f6ba54917f7416132c"
+metafile = true
+
+[[files]]
+file = "mods/libjf.pw.toml"
+hash = "59a3c4dd4cb24bae5034e69c68bbb6f96d907f17567f4076f84303738af12513"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "53f3769af22e0e4e69175ddcc1b6ea5cdd1d79816e628765e33e23c260706d09"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "e085b573ea7741bf045eef449074e0657b28dc667437706aed40837e2c39c5ca"
+metafile = true
+
+[[files]]
+file = "mods/respackopts.pw.toml"
+hash = "7a8bda01da6946441b25004ceaef7bfbd5594d5d074d2d3a97208b48eeffbdee"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "dc0a401cf28d6ea3f6d33a68cc48a17b8c06469a924067e15778dbd6b68c8ad9"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "3347c118f4d25bec015e4aecd3ce46358a37f7be2bdf28e717906546b97222a1"
 metafile = true

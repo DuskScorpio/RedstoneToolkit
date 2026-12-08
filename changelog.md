@@ -1,6 +1,6 @@
 ## News
 
-- Added 26.4-rc-1
+- Added 26.4
 
 ## Changes
 
@@ -17,6 +17,7 @@
 - 1.20.6-26.3:
   - BadOptimizations
 - 1.21.1-26.3:
+  - Axiom
   - Fabric API
   - More Culling
   - Packed Packs
@@ -34,6 +35,7 @@
 - 26.2-26.3:
   - Command Keys
   - ModernFix-mVUS
+  - spark
 - 1.21.1:
   - oωo (owo-lib)
 - 26.3:

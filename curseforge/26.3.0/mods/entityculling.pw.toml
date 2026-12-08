@@ -1,13 +1,13 @@
 name = "Entity Culling Fabric/Forge"
-filename = "entityculling-fabric-1.12.2-mc26.3.jar"
+filename = "entityculling-fabric-1.12.3-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "56c3a85e1e665526861a701e6fcd0d65e922dd11"
+hash = "c16a0d4d72857fe7a19dafc9aea51421d0ebe06d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9752309
+file-id = 10144428
 project-id = 448233

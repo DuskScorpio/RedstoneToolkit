@@ -1,0 +1,12 @@
+name = "Respackopts"
+filename = "respackopts-26.4.0.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "716cb7e885325b9799a92a1d69ffbaec120517bc"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10144567
+project-id = 430090

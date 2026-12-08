@@ -1,13 +1,13 @@
 name = "Reese's Sodium Options"
-filename = "reeses-sodium-options-fabric-2.2.7-beta.1+mc26.2.jar"
+filename = "reeses-sodium-options-fabric-2.2.7+mc26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/8PUKPzU5/reeses-sodium-options-fabric-2.2.7-beta.1%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/ZqqvXL1l/reeses-sodium-options-fabric-2.2.7%2Bmc26.2.jar"
 hash-format = "sha512"
-hash = "978732eb58c4273235245c9b23623fc035d9277734644be34604eaed8c2a59298d08998fdfefe62f141e3aadd03110dc30884a154c355d5519706b860e356e6d"
+hash = "5a4c0b4fca35f53f7781819270272e0aaeaf0a0837ef34989ef293f20cdb69cba6292ff434ee143326f67a705ac35c77380a64dbe115c96fd16fc367d4a1fd6f"
 
 [update]
 [update.modrinth]
 mod-id = "Bh37bMuy"
-version = "8PUKPzU5"
+version = "ZqqvXL1l"

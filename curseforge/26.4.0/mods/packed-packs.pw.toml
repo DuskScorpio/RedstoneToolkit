@@ -1,0 +1,13 @@
+name = "Packed Packs"
+filename = "packed_packs-fabric-2.5.0-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d678449c9568bfdca4ef72572daf09ab081f042f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10095255
+project-id = 1260514
