@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "e57f8e2136631c654f9851679d61c76c52f522f81aa79e181e4c7130a4162495"
+hash = "118162d3abd2d95e152563aa5060fc848cdeca42444873489218006931fe3ed8"
 metafile = true
 
 [[files]]
@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/gca.pw.toml"
-hash = "5c050dc4cd8f948a82f4cb323d0e767d9915a832417e6da5f5263c5014f17adc"
+hash = "3b36c74844da38b5d2716d35f9359f5ef4dd643bdb4da5e345bd789709065578"
 metafile = true
 
 [[files]]
@@ -227,7 +227,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "580170714873724400e00db93aa76106af56c4a76e65e1531d3199d45fb78933"
+hash = "092648e7aa05624294631030df9bf526cae4b7ca0147a846d8ec340cfdb4f731"
 metafile = true
 
 [[files]]
@@ -282,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/worldedit.pw.toml"
-hash = "77eab10af91f5cae0a2c999010ba72e7baeabefab2d43c6767b7def981b74839"
+hash = "1127d160ca4e5df3bcf02063600495c260048a6a1e73fe531095af799df4f4c5"
 metafile = true
 
 [[files]]
@@ -297,7 +297,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "a83a9b56f6a1987dfe63e55772689d7267d2bdbcc310c3d033da69da1135a356"
+hash = "c193831757c67ef98f239f432d4d94112c60bc7d128c0b7b97ee39b0c74a2582"
 metafile = true
 
 [[files]]

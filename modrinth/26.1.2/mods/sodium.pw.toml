@@ -1,13 +1,13 @@
 name = "Sodium"
-filename = "sodium-fabric-0.9.4-beta.1+mc26.1.2.jar"
+filename = "sodium-fabric-0.9.4+mc26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/AANobbMI/versions/uuAbsbbF/sodium-fabric-0.9.4-beta.1%2Bmc26.1.2.jar"
+url = "https://cdn.modrinth.com/data/AANobbMI/versions/PpYtWuMk/sodium-fabric-0.9.4%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "ce3319bf7edc8c2b93dd9d8194a9431c9cc9ac9c1f88b5ce11dc05539584e500539b77a1e5e5e6125906f6445ec4170cf8612598d353053a220a52ed7fe6b6ab"
+hash = "3ce85d6e3d551f2c5492e039ec5469e453b4da37e686756fe15f8b01666bd24418057259ee1a7f97510673f995ead93aa0d70504a3b0b9162e134af97e63f6e5"
 
 [update]
 [update.modrinth]
 mod-id = "AANobbMI"
-version = "uuAbsbbF"
+version = "PpYtWuMk"

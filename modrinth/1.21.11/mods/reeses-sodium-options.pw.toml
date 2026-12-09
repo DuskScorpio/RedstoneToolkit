@@ -2,6 +2,7 @@ name = "Reese's Sodium Options"
 filename = "reeses-sodium-options-fabric-2.2.2+mc1.21.11.jar"
 side = "client"
 pin = true
+# pinned for 1.21.11: matches the pinned Sodium 0.8.12 stack
 
 [download]
 url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/a0OPChhe/reeses-sodium-options-fabric-2.2.2%2Bmc1.21.11.jar"

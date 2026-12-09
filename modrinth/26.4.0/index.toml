@@ -7,7 +7,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet.pw.toml"
-hash = "f07de6f2993536d2c0062bebc6075aafd87b338ed7a4a3c0449119be6f4f1808"
+hash = "ddd4d1ccb349a918bb763c9ae54bb35b2f11be63df7788d43cea651a27dfc6a5"
 metafile = true
 
 [[files]]

@@ -2,6 +2,7 @@ name = "Sodium Extra"
 filename = "sodium-extra-fabric-0.9.1+mc1.21.11.jar"
 side = "client"
 pin = true
+# pinned for 1.21.11: matches the pinned Sodium 0.8.12 stack
 
 [download]
 url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/zmsIDdn6/sodium-extra-fabric-0.9.1%2Bmc1.21.11.jar"

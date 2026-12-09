@@ -1,12 +1,15 @@
 name = "GugleCarpetAddition"
-filename = "gugle-carpet-addition-v2.12.10+build.105.jar.disabled"
+filename = "gugle-carpet-addition-v2.12.4+build.88.jar.disabled"
 side = "server"
+pin = true
+# pinned for 26.2.0: 2.12.10 wrapper requires 26.4-, so use the 26.2 build
 
 [download]
-url = "https://cdn.modrinth.com/data/UHjbX5mk/versions/8yK6Cys7/gugle-carpet-addition-v2.12.10%2Bbuild.105.jar"
+url = "https://cdn.modrinth.com/data/UHjbX5mk/versions/oKdQHnpm/gugle-carpet-addition-v2.12.4%2Bbuild.88.jar"
 hash-format = "sha512"
-hash = "d978b6bd634a39245e1f86ee6fc50907680a51f5c44bd5f49287e037df06040bd93016104d630eb45205979abe04f3cea109e08fe99f99476cc7922c74871a72"
+hash = "72eb08c98b4071b735e414592c63e4e4fcad9fcbd0db56a1a5c467ce44d2e8af30447161c8e501755a21387fd8d7492a752c39d7020966679727b2ab16a90793"
 
+[update]
 [update.modrinth]
 mod-id = "UHjbX5mk"
-version = "8yK6Cys7"
+version = "oKdQHnpm"

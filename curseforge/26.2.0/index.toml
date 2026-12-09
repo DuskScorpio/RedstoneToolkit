@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "e57f8e2136631c654f9851679d61c76c52f522f81aa79e181e4c7130a4162495"
+hash = "118162d3abd2d95e152563aa5060fc848cdeca42444873489218006931fe3ed8"
 metafile = true
 
 [[files]]
@@ -232,7 +232,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "fbbd4c80a87c2bcb3f3c606680e51fda75b35f54c4df983e2861c12be1a65794"
+hash = "db21aae80c2f08ccbabbc635fcc914ec1c2e2352e486c579332959da77a9f384"
 metafile = true
 
 [[files]]
@@ -307,7 +307,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "2ff0b9f71334d9b35432f0e103d3a68afb970d85d3aea98f11a741bddd3131c9"
+hash = "48d1e3b604f9e9dd73823772da7ac413dbb2d9bfd4d09552c87b28546ee1ad6c"
 metafile = true
 
 [[files]]

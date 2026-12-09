@@ -1,13 +1,13 @@
 name = "YetAnotherConfigLib"
-filename = "yet_another_config_lib_v3-3.9.7+26.1-fabric.jar"
+filename = "yet_another_config_lib_v3-3.9.12-26.1-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ccb1503a786d833901ace18322b7b6c89d24c7cb"
+hash = "a70a729ca776269211d5c3106d6721d0f629f8ed"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8935500
+file-id = 10154152
 project-id = 667299
