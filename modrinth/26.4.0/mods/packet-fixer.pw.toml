@@ -1,0 +1,13 @@
+name = "Packet Fixer"
+filename = "PacketFixer-fabric-3.3.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/c7m1mi73/versions/a5bcUIut/PacketFixer-fabric-3.3.7.jar"
+hash-format = "sha512"
+hash = "0b01f78fb39fd359edc317508f50ddcf21ea442821a15e720cd37f60ac7da3d493333aa504c89df94ad816ed9c6dffd78722321d24def2a430b04e179acb2b94"
+
+[update]
+[update.modrinth]
+mod-id = "c7m1mi73"
+version = "a5bcUIut"

@@ -1,13 +1,13 @@
 name = "Ixeris"
-filename = "Ixeris-4.6.11-1.21.11-fabric.jar"
+filename = "Ixeris-4.7.0-1.21.11-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "821da405050266e18618f92b7493f590d4c3dbf5"
+hash = "e2d34ec1ab99e4f884f131e60c7f16b5578db1bc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9381077
+file-id = 10164842
 project-id = 1285307

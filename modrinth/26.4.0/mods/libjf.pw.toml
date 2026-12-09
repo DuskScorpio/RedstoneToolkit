@@ -3,10 +3,10 @@ filename = "libjf-26.4.1.jar.disabled"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "72f00150ab5dbcba5ff1cae9143c298395db6a5c"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/WKwQAwke/versions/ARljqOgf/libjf-26.4.1.jar"
+hash-format = "sha512"
+hash = "b51c4d238fba68029a7555a73b25cbe2cd4e244e0dfe0ff4f770bda603e77955b1bfa9f0429181ab21147dce292b6877d4091b6fa1f1df3e0c5807f9e3319bb5"
 
-[update.curseforge]
-file-id = 10148096
-project-id = 482600
+[update.modrinth]
+mod-id = "WKwQAwke"
+version = "ARljqOgf"

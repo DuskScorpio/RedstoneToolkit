@@ -1,8 +1,13 @@
 name = "Carpet"
-filename = "fabric-carpet-26.4-beta-7+v261119.jar"
+filename = "fabric-carpet-26.4+v261209.jar"
 side = "both"
 
 [download]
-url = "https://github.com/gnembon/fabric-carpet/releases/download/v26.4-beta-7/fabric-carpet-26.4-beta-7+v261119.jar"
-hash-format = "sha256"
-hash = "f13b169891f016a308a6a88a3341c90b20c89a733db075cc00fb94338b16515b"
+url = "https://cdn.modrinth.com/data/TQTTVgYE/versions/njLz4gX0/fabric-carpet-26.4%2Bv261209.jar"
+hash-format = "sha512"
+hash = "527932f802bcc5398a4b9163109f51d6b09a4441dbad737a9ec23fca381bc29a86372128fb4fa42169133d0d0026f08d5e1784c0f5bd2f72cb3511d581e0f4c9"
+
+[update]
+[update.modrinth]
+mod-id = "TQTTVgYE"
+version = "njLz4gX0"

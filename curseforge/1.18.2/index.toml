@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "2a03501f46e5754c855a2a907ce99a07e973d88f43d4b11220c1c669ab8e3dbd"
+hash = "3003cffbfaf2a39d1e9c085928d21de90ba59a2355c15fc4feacc51243a7a993"
 metafile = true
 
 [[files]]
@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "969de1df708d6971c101a0bd96ee071bea8938fbe4886ff782b5539d7ddf0d47"
+hash = "7abec19ef38c0ad6c709797232aba1b207bbf811e77d1d1960ccbb10ca4055f6"
 metafile = true
 
 [[files]]

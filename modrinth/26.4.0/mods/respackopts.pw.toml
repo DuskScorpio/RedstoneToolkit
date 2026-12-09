@@ -3,10 +3,10 @@ filename = "respackopts-26.4.0.jar.disabled"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "716cb7e885325b9799a92a1d69ffbaec120517bc"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/TiF5QWZY/versions/abmr5ZOu/respackopts-26.4.0.jar"
+hash-format = "sha512"
+hash = "429854621a88bb12d96f3f5ce16359a98ef5e3db5c60daada10187512a5ffe45d3bc99fead9435776818c3399a5ce92233327fe7c3693db92748f6885bf2ab39"
 
-[update.curseforge]
-file-id = 10144567
-project-id = 430090
+[update.modrinth]
+mod-id = "TiF5QWZY"
+version = "abmr5ZOu"

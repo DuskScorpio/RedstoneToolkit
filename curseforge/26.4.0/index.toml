@@ -1,13 +1,33 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "118162d3abd2d95e152563aa5060fc848cdeca42444873489218006931fe3ed8"
+metafile = true
+
+[[files]]
 file = "mods/c2me.pw.toml"
 hash = "6441fe4ce5257e9909990cf09bddb4ae490fe888101f13e8b1b9b85cb590d2e2"
 metafile = true
 
 [[files]]
+file = "mods/carpet-tis-addition.pw.toml"
+hash = "eb9cd32d8b6d93240db7f2bec8a24dbc2fba633c996c75e11c66c9d238787086"
+metafile = true
+
+[[files]]
 file = "mods/carpet.pw.toml"
 hash = "ddd4d1ccb349a918bb763c9ae54bb35b2f11be63df7788d43cea651a27dfc6a5"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "e3f25af0894337a94ac309c55eeac12ae81223b26b5e16d865fc832842cba65c"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "bf332435880dd27f56dbde562c3368d126c822127aef953f857eb07b197070a3"
 metafile = true
 
 [[files]]
@@ -17,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "9712dfeaffaecd1e12dcf23a6e6a1ad5517032f44a81d9be3667f2ee1017741e"
+hash = "6d69b74862ec4832c22461f8720141787b1aa376967986409bc705bf02421325"
 metafile = true
 
 [[files]]
@@ -26,8 +46,23 @@ hash = "05aa342aa86fcb98660e9740e7eda7db6f73f86dcfcef7c0393741cc5ba3e86a"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "e43cdb2a1f242bb60f6fd812ce89ad87290f0b9d201c8f881a71e0fe04f7def8"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "828f0cbc58745f4a1dd2dc5b6578a1f21008e7481eed32f6ba54917f7416132c"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "200f0a76a5f9fd64d6e815beb9c451f2ad57ed020d7c7836e5812fb0178ba4f0"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "230a132f49429c03d4b9afefc71dbf04a5ec8df5aa1eb94a9b91da74270c7db5"
 metafile = true
 
 [[files]]
@@ -41,8 +76,38 @@ hash = "53f3769af22e0e4e69175ddcc1b6ea5cdd1d79816e628765e33e23c260706d09"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "cc29a1d34f2d1bbd5e46b95e2f77e63e3c744dc92f1d8efafe6adef80d179a95"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "5a8f9b6eabf1865f8244839131d67ed4f3400bb834863b4b875452136ad02201"
+metafile = true
+
+[[files]]
+file = "mods/obe.pw.toml"
+hash = "9bfa09a9d900da94dcaf9ea5a2b8a695ce12151e461b0cd4651b81a3842485dc"
+metafile = true
+
+[[files]]
 file = "mods/packed-packs.pw.toml"
-hash = "e085b573ea7741bf045eef449074e0657b28dc667437706aed40837e2c39c5ca"
+hash = "14ed830600ee191d5aaab122c577f282acc7443e77095d4e5e1bd99dc4d56525"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "e965fe5e11c87733fc1edcc2d37fd25a7b27770e305c522707edbc625c4bd761"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "a1326bd8187dc244e073abfffe460ea9c0d69885252d392a876229603228eec8"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "665719f16dd71d3a428ebccd8307158dea97e34c657a048dc51430a8e1f36164"
 metafile = true
 
 [[files]]
@@ -56,6 +121,21 @@ hash = "dc0a401cf28d6ea3f6d33a68cc48a17b8c06469a924067e15778dbd6b68c8ad9"
 metafile = true
 
 [[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "af7988ef7144ee19a527018b7eb096adb1633ff850dbbbcb0b4d16336287a136"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "7ec4f8c0036ccdfe95dcde9308a95a41eb82691f7cf050493f1e2c4a90adc67d"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "3347c118f4d25bec015e4aecd3ce46358a37f7be2bdf28e717906546b97222a1"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "68ac0a916f56fdde5523dc9ab8b1febdca6f88579f1631372ca7be7ffcfa4876"
 metafile = true

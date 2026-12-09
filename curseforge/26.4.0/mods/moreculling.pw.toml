@@ -1,0 +1,13 @@
+name = "MoreCulling"
+filename = "moreculling-fabric-26.4-1.10.0-beta.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6bce94a64fdc7970b93647b313386b4db6375b06"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10159297
+project-id = 630104

@@ -1,13 +1,13 @@
 name = "Fabric API"
-filename = "fabric-api-0.169.2-26.4.jar"
+filename = "fabric-api-0.169.3-26.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "76cd786b058279e8a8d40d1947d6f0adca03e577"
+hash = "ede5bb9554c0e693211e94fd600bc047c40cc0f4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10115137
+file-id = 10162437
 project-id = 306612
