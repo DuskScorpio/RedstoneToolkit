@@ -71,6 +71,11 @@ hash = "047cb938db830af49d14674c89e0dad3d4c68adc71af37951e3ae7867bd0a9ea"
 metafile = true
 
 [[files]]
+file = "mods/item-scroller.pw.toml"
+hash = "86ef4721486d3ad0da8130cf521abb735f78ff1641ef3fcf2c07ff816a17388e"
+metafile = true
+
+[[files]]
 file = "mods/ixeris.pw.toml"
 hash = "0677795c1c3130cf8d9198c399d950d6d354f9bf439048f2ade7b2ab955c3569"
 metafile = true
@@ -81,8 +86,23 @@ hash = "d75a7ecffcdbe7e5c4b6056375022756740aea66d4ca5be5af250e0858892fce"
 metafile = true
 
 [[files]]
+file = "mods/litematica.pw.toml"
+hash = "71cdc14f184cc75c25d9ec074348e531d77bb2e207b39927862e309922bac580"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "f1e46c17501f2778faee7a9389988b46689fff6a969c392f41fe262b72e80b6a"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "0f6872038c9ce86805e11e07560c9384d5fa7fe5b4c315c48ec0807571b64fc2"
+metafile = true
+
+[[files]]
+file = "mods/minihud.pw.toml"
+hash = "adbed6ebcc73f52622232c95fba95f5d1655dd2d286efef9df242a28ee96eb0e"
 metafile = true
 
 [[files]]
@@ -143,6 +163,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "00df37dc62293de44beb97e2d2018f9836d687e1220c20cf2af1996abfcfe0e4"
+metafile = true
+
+[[files]]
+file = "mods/tweakeroo.pw.toml"
+hash = "4ff05ac2144d471e17cacbf195385ae9908f6091e3d1bd07d490b094ed1023b7"
 metafile = true
 
 [[files]]

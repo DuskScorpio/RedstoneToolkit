@@ -1,0 +1,13 @@
+name = "Tweakeroo"
+filename = "tweakeroo-fabric-26.4-0.31.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/t5wuYk45/versions/AjxhQesT/tweakeroo-fabric-26.4-0.31.0.jar"
+hash-format = "sha512"
+hash = "f60b2a596dcaa085d73776f4f710ca9cd715701a7fe93d0e1fc62e87b6122f2ac770edbb027e9c8f80b81f6cfa045c4a2a2992f6e5d959b0e71ed14a6afbfaf3"
+
+[update]
+[update.modrinth]
+mod-id = "t5wuYk45"
+version = "AjxhQesT"
