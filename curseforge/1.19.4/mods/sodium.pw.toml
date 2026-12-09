@@ -1,6 +1,7 @@
 name = "Sodium"
 filename = "sodium-fabric-mc1.19.4-0.4.10+build.24.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"
