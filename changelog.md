@@ -13,6 +13,7 @@
 - 1.19.4-26.3:
   - Entity Culling
   - No Chat Reports
+  - Sodium
   - Sodium Extra
 - 1.20.6-26.3:
   - BadOptimizations
@@ -22,7 +23,6 @@
   - More Culling
   - Packed Packs
   - Reese's Sodium Options
-  - Sodium
 - 1.21.11-26.3:
   - MiniHUD
   - Optimized Block Entities [OBE]

@@ -1,13 +1,13 @@
 name = "Packed Packs"
-filename = "packed_packs-fabric-2.4.0+1.21.1.jar"
+filename = "packed_packs-fabric-2.5.0+1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/8Pq6Exn2/versions/vh3zC1lR/packed_packs-fabric-2.4.0%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/8Pq6Exn2/versions/AM1P5LLs/packed_packs-fabric-2.5.0%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "b55f8b63a0610fa7c4d9c12ad8774c1f1bde5e871b6ee39423d7121fd478aaa5628b125473c14351e80251147ac7a096db6e1cba547158d2cdb93381fe94e439"
+hash = "a20f51098c5076845a5571a27fce077f7e694f0897913d6480c507ddc2eecec0584811bff8c2869a5a89b2d4cca185bef52b06ea1f3ab5b00275aae49e92c346"
 
 [update]
 [update.modrinth]
 mod-id = "8Pq6Exn2"
-version = "vh3zC1lR"
+version = "AM1P5LLs"
