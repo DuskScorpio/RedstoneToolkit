@@ -7,7 +7,7 @@ enabled_files:
     cf_slug: carpet
     name: Carpet
     urls:
-      26.4.0: "https://github.com/gnembon/fabric-carpet/releases/download/v26.4-beta-5/fabric-carpet-26.4-beta-5+v261104.jar"
+      26.4.0: "https://github.com/gnembon/fabric-carpet/releases/download/v26.4-beta-7/fabric-carpet-26.4-beta-7+v261119.jar"
   - mr_slug: carpet-tis-addition
     cf_slug: carpet-tis-addition
   - mr_slug: ibcarpet
@@ -94,10 +94,8 @@ enabled_files:
     version: "<=1.19.4"
   - mr_slug: sodium
     cf_slug: sodium
-    # 1.19.4 is pinned to Sodium 0.4.10; Indium requires exactly that version
   - mr_slug: sodium-extra
     cf_slug: sodium-extra
-    # 1.19.4 is pinned to Sodium Extra 0.4.18; 0.4.19 needs Sodium 0.4.11
 
   # QoL
   - mr_slug: auth-me

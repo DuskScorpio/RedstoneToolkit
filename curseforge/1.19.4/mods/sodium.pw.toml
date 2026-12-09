@@ -2,6 +2,7 @@ name = "Sodium"
 filename = "sodium-fabric-mc1.19.4-0.4.10+build.24.jar"
 side = "both"
 pin = true
+# pinned for 1.19.4: Indium 1.0.19+mc1.19.4 hard-requires Sodium 0.4.10
 
 [download]
 hash-format = "sha1"

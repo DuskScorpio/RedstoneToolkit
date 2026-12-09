@@ -2,6 +2,7 @@ name = "GugleCarpetAddition"
 filename = "gugle-carpet-addition-v2.12.8+build.97.jar.disabled"
 side = "both"
 pin = true
+# pinned for 26.3.0: 2.12.10 ships a 26.4-only jar; 2.12.8 is the 26.3 build
 
 [download]
 hash-format = "sha1"

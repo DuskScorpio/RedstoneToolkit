@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
 
 [[files]]
@@ -72,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/commandkeys.pw.toml"
-hash = "dee059750244a52ae468283a0912cd9a10684df34aefc161b9b46d7900231bb1"
+hash = "ea1537898221cf5daaa5fb1a0c70901d83020233428be063ecebea1d41f9aa51"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/gca.pw.toml"
-hash = "4efa471b6d2fddffd07a4200ab3f852f0810de22e23d5919637d8631bbf0feb4"
+hash = "c8db1f2c24fae3b3e7b7e2d9684e6958fab3168bece44a764394ed9381d36404"
 metafile = true
 
 [[files]]
@@ -222,7 +222,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "cb4b411882267dfba9ab18f33d3fa69f3f4a545e996411000a3ed6315f3b8452"
+hash = "90f523ea100fd1eebaebc2a63af609fee009d8382a86f9964c83ff3e2144bdc7"
 metafile = true
 
 [[files]]
@@ -252,7 +252,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "d67429edf0f6fdc363b37d2ea664c3cbcc622b4e97b89a55aef8b017c846b2dc"
+hash = "fe04009cd09a5be5ca3f704c2d8c6a07b1088181c3e04187dc2148e49a271f69"
 metafile = true
 
 [[files]]
@@ -287,7 +287,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "b232a176d5eb86dd4de4d7968a3f6696a736ebf61155126999e9cfae562e826d"
+hash = "2b92774c95347ed10a509cc070218a4a07b5db767dcb1aa2829ccb01b9f3620f"
 metafile = true
 
 [[files]]
@@ -312,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "3a6745ae421c81186b4101bd372e01e677e3a0d4074aca283d58e43f34c7aba9"
+hash = "35b33957d8ed0a156183f36e6dd36c3e69920221a91c8423d5cc4dbd1aaab898"
 metafile = true
 
 [[files]]
@@ -322,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
+hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
 
 [[files]]
@@ -392,7 +392,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "568c2b12cadae2518cd83506a96e023e06552ff99d35322f6cb85f755f187686"
+hash = "b05735b3360b230715ba3a354003da5a0a1a0f84d00ad297bc649d2da09ed922"
 metafile = true
 
 [[files]]

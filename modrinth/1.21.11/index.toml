@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "20d26bcf7f2f4ef4eb858390034231cb2907577a43e9c49ea6a75667c120f0fc"
+hash = "98bc6c358c1d9d410e8b032f0dbd2094e52560137b3a280a817b3786d8bf4369"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "0c2a00cdbcf84f32ed8c6232e94cadb586bf1280d6b922818db808c16c6d8a77"
+hash = "2344610cf27ef03c56735743cc94ad46ea6088baa69b9474d37557f2df0c404d"
 metafile = true
 
 [[files]]
@@ -152,7 +152,7 @@ metafile = true
 
 [[files]]
 file = "mods/gca.pw.toml"
-hash = "4efa471b6d2fddffd07a4200ab3f852f0810de22e23d5919637d8631bbf0feb4"
+hash = "4cbe756bc95ddc801bbc37265ffa90de1522b716d8e1219a050e98a6ce534f0d"
 metafile = true
 
 [[files]]
@@ -207,7 +207,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "32ccffb6a4a0b469ffcdc09727118aec54b10f732f8b1d647fc65b96183a972c"
+hash = "26fd9eaec026e051ad4f53e0907b923617e718aeef50a120ace91b0566d8c4eb"
 metafile = true
 
 [[files]]
@@ -222,7 +222,7 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "3f98b8818a028223e2f1fe07b0f4e1afa873aafa28770f6c7a275c57d2f50f15"
+hash = "dd781ae48bc61789adff38b1ccc2764b1f6f7207f63e2685480ea22c8555631a"
 metafile = true
 
 [[files]]
@@ -237,7 +237,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "85b7612aaf49e6c2eac33697e6d909f2e94adadc50d0bc706d9a552a0ac95d51"
+hash = "4fa67dd28092461b658dab8c9df8c23667ddeb942a940ca8ab032bbcb1050d6a"
 metafile = true
 
 [[files]]
@@ -297,7 +297,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "66ae4a425e4a101670d5c354483013c2dfe031cacdcad2f6719f61764becc742"
+hash = "6861604c0da8f8d78f8cfe36612834e49e99c88fa26e08b009e2c1b4c3234bfd"
 metafile = true
 
 [[files]]
@@ -307,7 +307,7 @@ metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "45122afe30723fa622917ecd558b22e2bf4c2883ba84fb406c168e12c8d7177e"
+hash = "cb077ebe77b38412e6e54ec168fbd7b75643f0a7f4c4ed96422ba5e2e16c7843"
 metafile = true
 
 [[files]]
@@ -317,12 +317,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "f628fb27a4ac42dc6340d7b496747e4a1a4bbf764e8a00854b8cb79581c1ae59"
+hash = "c89cb65fa54d7fb52e8a686f0465057f0039685e61d3948cf1ad3306bbc804a4"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "9404aa71aa027cac3e354b8d3e8c05f6fa2defe7ced3d99cbdfbb5a35627c15b"
+hash = "5193e6df7d15f2289e7b59ace341a142cdebb86a5dda1a6d0b71ee4397fa2ce4"
 metafile = true
 
 [[files]]

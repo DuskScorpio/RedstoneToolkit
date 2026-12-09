@@ -1,13 +1,13 @@
 name = "Reese's Sodium Options"
-filename = "reeses-sodium-options-fabric-2.2.7-mc26.1.2.jar"
+filename = "reeses-sodium-options-fabric-2.2.9-mc26.1.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1968826702f15c5415fb30227bbbc791b921dd90"
+hash = "12bea062cb33a26b25d67661c5b8e3a0831ea633"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10136323
+file-id = 10159008
 project-id = 511319

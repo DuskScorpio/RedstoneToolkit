@@ -2,6 +2,7 @@ name = "Sodium"
 filename = "sodium-fabric-0.8.12+mc1.21.11.jar"
 side = "client"
 pin = true
+# pinned for 1.21.11: 0.8.13 breaks Iris 1.10.7 and no newer Iris exists
 
 [download]
 url = "https://cdn.modrinth.com/data/AANobbMI/versions/NFkjnzWE/sodium-fabric-0.8.12%2Bmc1.21.11.jar"

@@ -108,14 +108,14 @@ jobs:
           enabled = []
           skipped = []
           keep_disabled = {
-              # Known hard conflicts when all optional mods are enabled.
+              # Optional mods that must stay off in the enable-all boot test.
               "1.16.5": {"dashloader", "essentialaddons"},
               "1.18.2": {"dashloader"},
               "1.19.4": {"dashloader", "viafabricplus"},
               "1.21.1": {"spark"},
-              "1.21.11": {"voxy"},
-              "26.2.0": {"voxy"},
-              "26.3.0": {"iris"},
+              "26.1.2": {"iris"},  # Sodium 0.9.4 breaks Iris <=1.11.4, the newest for 26.1.2
+              "26.2.0": {"voxy", "iris"},  # voxy needs Sodium 0.9.2, pack has 0.9.4
+              "26.3.0": {"iris"},  # iris mutually exclusive with voxy
           }.get(pack_version, set())
 
           for path in sorted(mods_dir.glob("*.pw.toml")):
