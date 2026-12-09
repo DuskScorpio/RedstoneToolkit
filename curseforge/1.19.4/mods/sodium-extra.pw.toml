@@ -1,6 +1,7 @@
 name = "Sodium Extra"
 filename = "sodium-extra-0.4.18+mc1.19.4-build.100.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

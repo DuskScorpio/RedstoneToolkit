@@ -94,8 +94,10 @@ enabled_files:
     version: "<=1.19.4"
   - mr_slug: sodium
     cf_slug: sodium
+    # 1.19.4 is pinned to Sodium 0.4.10; Indium requires exactly that version
   - mr_slug: sodium-extra
     cf_slug: sodium-extra
+    # 1.19.4 is pinned to Sodium Extra 0.4.18; 0.4.19 needs Sodium 0.4.11
 
   # QoL
   - mr_slug: auth-me
