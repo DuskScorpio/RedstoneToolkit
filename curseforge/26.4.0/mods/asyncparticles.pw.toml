@@ -1,0 +1,13 @@
+name = "AsyncParticles"
+filename = "AsyncParticles-26.4.2.0-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3bbe0e15fb9948d92e663c39e76c8bc13912b5a4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10157221
+project-id = 1215753

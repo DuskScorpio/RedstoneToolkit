@@ -6,6 +6,11 @@ hash = "dae0af660f3a3bbce3952a1787247ef6cb338010d65ddc96737aa97fb8b8c13b"
 metafile = true
 
 [[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "7f426f0ff7a0f6a8a12caba93be8529f7827c1bb772f211b54a0b9739164b3be"
+metafile = true
+
+[[files]]
 file = "mods/auth-me.pw.toml"
 hash = "740ac4f9bb4f2189d4cf6e45e4c55723ef0e4af0b4d85e730d3c7c05ac95f277"
 metafile = true
@@ -68,6 +73,11 @@ metafile = true
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "1dbc3826ef9ef618f9d239a5f3f821c6bc047812f9e1603778482d0b5530cec5"
+metafile = true
+
+[[files]]
+file = "mods/entitycollisionoptimizer.pw.toml"
+hash = "3739ed0b7255eb95c9c11b37d8ae68c37833fb160db0ff1c9946413d26339c69"
 metafile = true
 
 [[files]]

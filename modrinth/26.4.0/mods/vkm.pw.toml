@@ -1,0 +1,13 @@
+name = "Vanilla Keybind Manager"
+filename = "vkm-v1.0.12-mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/39p3Ro1i/versions/2C4jwTtp/vkm-v1.0.12-mc26.4.jar"
+hash-format = "sha512"
+hash = "47f50d0e63ba0cd10ff070e78c991ea8d0c2780eca037e16d4adec239d05e00261b2245fee1704c7c9abbfb06f479f6978e1ab537ff59d670b6a6e55a4a676b7"
+
+[update]
+[update.modrinth]
+mod-id = "39p3Ro1i"
+version = "2C4jwTtp"

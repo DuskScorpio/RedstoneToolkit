@@ -1,0 +1,13 @@
+name = "Krypton"
+filename = "krypton-0.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "28d0467d0d09ef6be4ae06f7f168dc143143d578"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10183173
+project-id = 428912

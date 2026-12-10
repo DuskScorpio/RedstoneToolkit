@@ -1,0 +1,8 @@
+name = "EntityCollisionOptimizer"
+filename = "entity_collision_optimizer-1.0.0-mc26.3-alpha.12.jar.disabled"
+side = "both"
+
+[download]
+url = "https://github.com/water2004/EntityCollisionOptimizer/releases/download/v1.0.0-alpha.12/entity_collision_optimizer-1.0.0-mc26.3-alpha.12.jar"
+hash-format = "sha256"
+hash = "c1080fa959fd0632760a1ba8055c4fae7068fe1c00bedefdb181bb49b5492795"

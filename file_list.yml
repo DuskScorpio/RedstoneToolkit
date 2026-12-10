@@ -57,6 +57,9 @@ enabled_files:
     cf_slug: zconfig
 
   # Performance
+  - mr_slug: asyncparticles
+    cf_slug: asyncparticles
+    version: ">=1.21.1"
   - mr_slug: badoptimizations
     cf_slug: badoptimizations
   - mr_slug: ebe
@@ -204,6 +207,12 @@ disabled_files:
   - mr_slug: dynamic-fps
     cf_slug: dynamic-fps
     version: "<1.21.2"
+  - name: EntityCollisionOptimizer
+    version: ">=26.1.0"
+    urls:
+      26.1.2: "https://github.com/water2004/EntityCollisionOptimizer/releases/download/v1.0.0-alpha.12/entity_collision_optimizer-1.0.0-mc26.1-alpha.12.jar"
+      26.2.0: "https://github.com/water2004/EntityCollisionOptimizer/releases/download/v1.0.0-alpha.12/entity_collision_optimizer-1.0.0-mc26.2-alpha.12.jar"
+      26.3.0: "https://github.com/water2004/EntityCollisionOptimizer/releases/download/v1.0.0-alpha.12/entity_collision_optimizer-1.0.0-mc26.3-alpha.12.jar"
   - mr_slug: scalablelux
     cf_slug: scalablelux
     version: ">=1.21.0"

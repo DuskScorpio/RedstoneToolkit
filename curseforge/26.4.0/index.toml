@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "7274217fde04985c18affcbc6e85addcca6d8b7b8302dacf70d3ceaaa6a623ff"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "118162d3abd2d95e152563aa5060fc848cdeca42444873489218006931fe3ed8"
 metafile = true
@@ -66,6 +71,11 @@ hash = "230a132f49429c03d4b9afefc71dbf04a5ec8df5aa1eb94a9b91da74270c7db5"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "fbb8567b72849d7f170f34b8c9f981763ed5269dffafdceb2388ef4835a3aa34"
+metafile = true
+
+[[files]]
 file = "mods/libjf.pw.toml"
 hash = "59a3c4dd4cb24bae5034e69c68bbb6f96d907f17567f4076f84303738af12513"
 metafile = true
@@ -73,6 +83,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "53f3769af22e0e4e69175ddcc1b6ea5cdd1d79816e628765e33e23c260706d09"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "05ee8b54f4e170e2824110808ca70fb81960b49bdf9f33af643729db77f59667"
 metafile = true
 
 [[files]]

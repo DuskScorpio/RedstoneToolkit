@@ -1,0 +1,13 @@
+name = "AsyncParticles"
+filename = "AsyncParticles-26.1.2.10+26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/c3onkd5k/versions/2WUsFSIm/AsyncParticles-26.1.2.10%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "cf8d98fc566e7239bbc29c18aef6cc6906943b8b9bc9ab6e3c18b2bb0f6bc2c281e00ea008db07b1dbbde5619a28cc4a76d40e0523d1754ad58d3aa82f14131d"
+
+[update]
+[update.modrinth]
+mod-id = "c3onkd5k"
+version = "2WUsFSIm"
