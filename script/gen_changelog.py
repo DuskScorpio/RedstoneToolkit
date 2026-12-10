@@ -193,6 +193,16 @@ def main() -> None:
         "--",
         f"{PLATFORM}/*/mods/*.pw.toml",
     ).splitlines()
+    # weekly-sync generates the changelog before staging, so freshly installed
+    # mod files are still untracked and invisible to git diff.
+    added_mod_paths += run_git(
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "--",
+        f"{PLATFORM}/*/mods/*.pw.toml",
+    ).splitlines()
+    added_mod_paths = sorted(set(added_mod_paths))
     for rel in added_mod_paths:
         path = REPO / rel
         parts = Path(rel).parts
