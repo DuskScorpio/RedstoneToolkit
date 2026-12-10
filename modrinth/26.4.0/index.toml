@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "27585c1a752b2121a59fab5154b8d9df7ed2c278a9637ee51dda1fad13b68d2e"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
@@ -81,6 +86,11 @@ hash = "0677795c1c3130cf8d9198c399d950d6d354f9bf439048f2ade7b2ab955c3569"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "c25f4520bb47c1d22457cda782050c373f1d33d08605720fdf711251890bd150"
+metafile = true
+
+[[files]]
 file = "mods/libjf.pw.toml"
 hash = "d75a7ecffcdbe7e5c4b6056375022756740aea66d4ca5be5af250e0858892fce"
 metafile = true
@@ -103,6 +113,11 @@ metafile = true
 [[files]]
 file = "mods/minihud.pw.toml"
 hash = "adbed6ebcc73f52622232c95fba95f5d1655dd2d286efef9df242a28ee96eb0e"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "c3461c1b99eed6c6d6bb5bcf6b51a5e571e588b16890b9d49dd27504b3644b7e"
 metafile = true
 
 [[files]]
@@ -168,6 +183,11 @@ metafile = true
 [[files]]
 file = "mods/tweakeroo.pw.toml"
 hash = "4ff05ac2144d471e17cacbf195385ae9908f6091e3d1bd07d490b094ed1023b7"
+metafile = true
+
+[[files]]
+file = "mods/vkm.pw.toml"
+hash = "b4ee3d98a1aa7ac600eaa89667e4e7fc58f9f793c99e94cdcecf12130e4b0443"
 metafile = true
 
 [[files]]

@@ -66,6 +66,7 @@ These mods are enabled by default and recommended to the user
 <details>
 <summary><strong>Performance</strong></summary>
 
+- [AsyncParticles](https://modrinth.com/mod/asyncparticles) - Async particle ticking and GPU-accelerated particle rendering
 - [BadOptimizations](https://modrinth.com/mod/badoptimizations) - Micro optimizations that improve client performance without altering gameplay
 - [Enhanced Block Entities](https://modrinth.com/mod/ebe) [[1]](#ref-1) - Reduces block entity FPS lag and improves their visuals on versions ≤1.21.4
 - [EntityCulling](https://modrinth.com/mod/entityculling) - Hides entities and block entities that are not visible
@@ -175,6 +176,7 @@ These mods are disabled by default and can be enabled if desired
 
 - [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric) - Improves chunk generation, I/O, and loading performance by utilizing multiple CPU cores
 - [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) - Reduces resource usage by lowering the frame rate when the game window is inactive or backgrounded on versions <1.21.2
+- [Entity Collision Optimizer](https://github.com/water2004/EntityCollisionOptimizer) - Accelerates vanilla entity collisions with a native FFM backend (server-side)
 - [ScalableLux](https://modrinth.com/mod/scalablelux) - Optimizes lighting engine performance for improved FPS
 - [Starlight](https://modrinth.com/mod/starlight) - Rewrites the lighting engine to significantly improve performance and fix lighting errors
 - [Voxy](https://modrinth.com/mod/voxy) - Light-weight LoD rendering mod enabling extreme render distances

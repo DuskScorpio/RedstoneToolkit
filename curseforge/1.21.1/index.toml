@@ -6,6 +6,11 @@ hash = "66728ab0b93b9e6986efa4fdc7ef6c8d6889b96d454f094c3447fcc97fbb40d3"
 metafile = true
 
 [[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "859ba70e50690f4e413e83a1bf9b03086aa79c5a38e91a34d3dc28801b1a504c"
+metafile = true
+
+[[files]]
 file = "mods/auth-me.pw.toml"
 hash = "424b579f2216c3ae3b2f64020635230e5493cdd8950635c9ba905c0487f6ecee"
 metafile = true

@@ -1,0 +1,13 @@
+name = "ModernFix-mVUS"
+filename = "modernfix-5.27.21-build.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "41b2376fb6221c5ca151d1e679701fd66fcae78f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10183745
+project-id = 1367508
