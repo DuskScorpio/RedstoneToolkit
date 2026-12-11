@@ -192,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "a497456ed4eb0c8b6b2641c48fbf830d92b0c26f7d72256f7d22c6c78bde4081"
+hash = "130ace54bec945935d8a778f980821a07930a7d70103afdce6a75385abf37636"
 metafile = true
 
 [[files]]
@@ -237,7 +237,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "2a0db5dbf177ee1c45b3b7e9a2041770f6abdf96c3c9b40397f235830174788d"
+hash = "c0c309e2a5c0c1db7d15f85dbe60cea7e850838be9c92b49239ae67461035760"
 metafile = true
 
 [[files]]
@@ -372,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "mods/vkm.pw.toml"
-hash = "638cffa0a41910c5afcabaaaa27a97af31e5c617434645bb54603367cd5d4462"
+hash = "4d841bf9ebb2658df21f722349e730411f6f3ba6b9aecded1b3f453224291747"
 metafile = true
 
 [[files]]

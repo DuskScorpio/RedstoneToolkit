@@ -1,13 +1,13 @@
 name = "Vanilla Keybind Manager"
-filename = "vkm-v1.0.11-mc1.19.4.jar"
+filename = "vkm-v1.0.12-mc1.19.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/39p3Ro1i/versions/ttUxhHkF/vkm-v1.0.11-mc1.19.4.jar"
+url = "https://cdn.modrinth.com/data/39p3Ro1i/versions/gprGY8HL/vkm-v1.0.12-mc1.19.4.jar"
 hash-format = "sha512"
-hash = "913d1f36ae6c94b4557b0bbc90f23f22e4a8feb93b6609ee08b43006e59e76dd03974ba5275290f6f22514a5adf8d8441a1af16310a5670c9f06a2f7e190f5c5"
+hash = "1629180cb972c79892f9f0b69a4b4483ec871a408254b8125e33c74909402d37c0e98483c736926bac1baaf985c2808ae6a60e2e45e0de324a65823fef7b1765"
 
 [update]
 [update.modrinth]
 mod-id = "39p3Ro1i"
-version = "ttUxhHkF"
+version = "gprGY8HL"

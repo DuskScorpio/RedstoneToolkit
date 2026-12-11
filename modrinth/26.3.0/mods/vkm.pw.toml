@@ -1,13 +1,13 @@
 name = "Vanilla Keybind Manager"
-filename = "vkm-v1.0.11-mc26.3.jar"
+filename = "vkm-v1.0.12-mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/39p3Ro1i/versions/ZLk6sNj8/vkm-v1.0.11-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/39p3Ro1i/versions/YUNZxexk/vkm-v1.0.12-mc26.3.jar"
 hash-format = "sha512"
-hash = "1656f36686117bcecaef0ecbf60025836ba025d64750b85dc194a221c98cfa800b578eaca89bc0ec4f9f0af563d7c084b19c3be0f6a8ff14d7103f0b083f38e7"
+hash = "efed5451693d5fbcdec48996893b5148759de6b59aaa5d4abe9e2b88f3c6cb5da6d8945831ff2fc6c42059e16692c84fc87088e04ef2e3296aa0d2e9021bc80e"
 
 [update]
 [update.modrinth]
 mod-id = "39p3Ro1i"
-version = "ZLk6sNj8"
+version = "YUNZxexk"

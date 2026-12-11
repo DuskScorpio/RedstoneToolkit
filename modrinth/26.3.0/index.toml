@@ -232,7 +232,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
 metafile = true
 
 [[files]]
@@ -357,7 +357,7 @@ metafile = true
 
 [[files]]
 file = "mods/vkm.pw.toml"
-hash = "34034cbaeec783d01fa74a9ca43386b99037929538f5af038dceb1a9c52bbcfc"
+hash = "c0cf5f06b88210d01fb58fd15fe4854ab1c6fd3e79c2b1385600a56596567c16"
 metafile = true
 
 [[files]]

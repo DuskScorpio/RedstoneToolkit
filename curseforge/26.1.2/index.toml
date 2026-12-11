@@ -187,12 +187,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "823423238c3c5c3c34d0aecd1dcca537a6f2d5ddb07ab9b2690f9e8024e201b2"
+hash = "1ffaf379790c72a359e2b92886d72477fd2b4cb9c1593f8ea5c7a073bd4bc86c"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "0d07cd8c841ed2cbd1768d67a6a4a1e128dc32ee6b9f61e17b307064ee628ea0"
+hash = "8f80aabdb259807b3da25c77bbfe3c94e710785ff3a31df1fa38944610aad0ad"
 metafile = true
 
 [[files]]

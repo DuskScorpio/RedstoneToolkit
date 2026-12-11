@@ -1,0 +1,13 @@
+name = "NBT Autocomplete"
+filename = "NBTac-FABRIC-26.4-2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6036206d2e7809b8051dab305baf38d56e4526f8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10197032
+project-id = 813557

@@ -1,13 +1,13 @@
 name = "Mod Menu"
-filename = "modmenu-17.1.0-beta.1.jar"
+filename = "modmenu-17.1.0-beta.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/apQqV0t1/modmenu-17.1.0-beta.1.jar"
+url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/fgxpDAZu/modmenu-17.1.0-beta.2.jar"
 hash-format = "sha512"
-hash = "fae662b9667b4fe8ce2d514f66fe567f1b06d08c7ba08d7c14b8fc42aea49b6877bef440444387c4271929082edf5d7e3b07633af63bb2816c20fe052bb720e6"
+hash = "fe97d4856d27497866da6e5dae9ac426e5b9922426f9e2d8f3e41b651e1fdd932d28c72fcb53b326ce0975e185f31e0912019d8326976f42337cb26f6b23a856"
 
 [update]
 [update.modrinth]
 mod-id = "mOgUt4GM"
-version = "apQqV0t1"
+version = "fgxpDAZu"

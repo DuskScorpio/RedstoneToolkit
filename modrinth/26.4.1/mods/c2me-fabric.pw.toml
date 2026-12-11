@@ -1,0 +1,12 @@
+name = "Concurrent Chunk Management Engine (Fabric)"
+filename = "c2me-fabric-mc26.4.1-rc-1-0.4.2-alpha.0.160.jar.disabled"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VSNURh3q/versions/L60r0TWH/c2me-fabric-mc26.4.1-rc-1-0.4.2-alpha.0.160.jar"
+hash-format = "sha512"
+hash = "e345bd20691ae75ae498247d4c88cdc66bfeaf8f3e89e0f9c446b3b1b3d3dfaff21a80d4832b9279b6b24446409c3c6e7ac2fb4f29917c98945254051c0e3483"
+
+[update.modrinth]
+mod-id = "VSNURh3q"
+version = "L60r0TWH"

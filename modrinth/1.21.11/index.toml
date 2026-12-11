@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "3f639d84a966ad1d46c82d805a7ed61122148da50940ade41cd80983a19fab78"
+hash = "7b59f0e8662f6b830484486c1997589419848c1ec65bdf3efe4acdc422ea4a30"
 metafile = true
 
 [[files]]
@@ -242,7 +242,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "4fa67dd28092461b658dab8c9df8c23667ddeb942a940ca8ab032bbcb1050d6a"
+hash = "36ea33b64dfa96d2cec992c7f6f25008f5786f3ebfbfa27774c4422192f890f2"
 metafile = true
 
 [[files]]
@@ -382,7 +382,7 @@ metafile = true
 
 [[files]]
 file = "mods/vkm.pw.toml"
-hash = "0b5e6a3065f3c547083937b6454f36373612c18ccc55bd622faed50eafc3c3d7"
+hash = "9cecd02bb7b76e6d6d304b551b1a3a306aab53ca62582b576d651035716adf4f"
 metafile = true
 
 [[files]]

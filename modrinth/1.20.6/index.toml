@@ -392,7 +392,7 @@ metafile = true
 
 [[files]]
 file = "mods/vkm.pw.toml"
-hash = "7520b84a906b45e69a47ff727c1fbb84d3e86665e4611c91d053590a3fb18778"
+hash = "753cb46be20ae5b561fed51f7b952ef2deaafb66fb7e4ad54acfced962b06398"
 metafile = true
 
 [[files]]

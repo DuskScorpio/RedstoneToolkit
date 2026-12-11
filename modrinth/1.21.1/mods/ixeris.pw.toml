@@ -1,13 +1,13 @@
 name = "Ixeris"
-filename = "Ixeris-4.6.11+1.21.1-fabric.jar"
+filename = "Ixeris-4.7.0+1.21.1-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/VjOJ71vv/Ixeris-4.6.11%2B1.21.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/2L9xPZDO/Ixeris-4.7.0%2B1.21.1-fabric.jar"
 hash-format = "sha512"
-hash = "97826e918cb944360e3be037ab901a71383b743c3c99b7e8ed6ccc0eef01b988481399c22cb65adc8243e247658ba3bfbba0d022fb62cbad871d3836cd80973d"
+hash = "bdf3dbe075823b67ddd8a1bcb1f7ccbd5f8e1a130d2199da992427f042123256623d27d0ec46401d3f238d7e88692736a8b22e3c8df86238e48ad5bc3342eef6"
 
 [update]
 [update.modrinth]
 mod-id = "p8RJPJIC"
-version = "VjOJ71vv"
+version = "2L9xPZDO"

@@ -1,0 +1,11 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "a32a22b556167c6dbc7a48d300b479fce598d36d1f89c68495145d50f550c3d3"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f6891e71bae72578e96113fb1aa00086f0b3cf0cbfb7cec3a3158a1163653191"
+metafile = true

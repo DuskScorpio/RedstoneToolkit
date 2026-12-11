@@ -1,0 +1,13 @@
+name = "RedstoneToolkit"
+author = "Scorpio"
+version = "0.17.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "406b47261f04a8c3ed57cf42d61da96426983fe0ac86b22b20eecebdda20e076"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1-rc-1"

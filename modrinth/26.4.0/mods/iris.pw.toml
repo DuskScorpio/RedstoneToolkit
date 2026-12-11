@@ -1,12 +1,12 @@
 name = "Iris Shaders"
-filename = "iris-fabric-1.12.3+mc26.4.jar.disabled"
+filename = "iris-fabric-1.12.4+mc26.4.jar.disabled"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/YL57xq9U/versions/azsy2hvt/iris-fabric-1.12.3%2Bmc26.4.jar"
+url = "https://cdn.modrinth.com/data/YL57xq9U/versions/ZPKMScvh/iris-fabric-1.12.4%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "e97e70bcd206ae34c3552eec8c85eb8806c42c9edd593ef3b8118e58f3a10ccd5e9e0a14cc439d32c8ddbec5b4f66a203aea750ca9671fceb213cf631550fc32"
+hash = "fa6d570ea23344e18ae9411fa6d15a6bd5271dead1a246ea6a65160555b399d05da444d4ee44a3f2eb1a08af4f327e38c621c57247b296deda3ed36ff7619cae"
 
 [update.modrinth]
 mod-id = "YL57xq9U"
-version = "azsy2hvt"
+version = "ZPKMScvh"

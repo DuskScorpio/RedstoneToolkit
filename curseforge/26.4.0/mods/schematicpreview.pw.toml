@@ -1,0 +1,12 @@
+name = "SchematicPreview"
+filename = "schematicpreview-0.0.17-26.4.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "eb9d0c7f5e1b76ceef249266135a358f339ca90b"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10198454
+project-id = 1206865

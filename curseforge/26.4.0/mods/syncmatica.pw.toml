@@ -1,0 +1,13 @@
+name = "Syncmatica"
+filename = "syncmatica-fabric-26.4-0.3.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c06b1f782c34339d3407e8b93a2ddba2ca56aaa1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10208237
+project-id = 525116

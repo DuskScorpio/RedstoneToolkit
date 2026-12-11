@@ -52,7 +52,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "eaa0d71db5050470954fdd6200521456b18ed00cba1a91b1954c4d6ced00dc1b"
+hash = "f6891e71bae72578e96113fb1aa00086f0b3cf0cbfb7cec3a3158a1163653191"
 metafile = true
 
 [[files]]
@@ -66,13 +66,18 @@ hash = "63e9a871aec39c4be75d00325936d68be93b9feb65466f5592704ea6c9422459"
 metafile = true
 
 [[files]]
+file = "mods/ibcarpet.pw.toml"
+hash = "966db4dd976166d9a2fbe6b89583c85492f10baf0544cabbb0f8090fbe090658"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
 metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "047cb938db830af49d14674c89e0dad3d4c68adc71af37951e3ae7867bd0a9ea"
+hash = "cd8ee2a2b97d62bec3e53dc46fd7bf1b46f77c09334284a999c7396c4dc50990"
 metafile = true
 
 [[files]]
@@ -131,6 +136,11 @@ hash = "a04221ee702f8b0f1eb75d5d45309bfc8fd53de8f6575ba26baa473dcb376b52"
 metafile = true
 
 [[files]]
+file = "mods/nbt-autocomplete.pw.toml"
+hash = "f5d8613ced34476638e937165c29cf1639ad3cc5bf94e24b660c79e54e93ba8f"
+metafile = true
+
+[[files]]
 file = "mods/obe.pw.toml"
 hash = "44e5b377ee9200e489f357d4181bdf1285558d0153a842e44fedccd03958b17f"
 metafile = true
@@ -166,6 +176,11 @@ hash = "198afd767b044689bb159196823426cc05f79749ca568cab003a100f81511658"
 metafile = true
 
 [[files]]
+file = "mods/schematicpreview.pw.toml"
+hash = "eaf8b20c6c0cd8b10b558fb94d233dcb88dd7b79e7dbc7138e68990778989ce0"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "e451730478cd6fe2aa082683304c938b861d6bc2f1103991d0a976cb6662af69"
 metafile = true
@@ -178,6 +193,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "00df37dc62293de44beb97e2d2018f9836d687e1220c20cf2af1996abfcfe0e4"
+metafile = true
+
+[[files]]
+file = "mods/syncmatica.pw.toml"
+hash = "d5e19c415686067ea75715ccdb831814a1b85f5d46b9df3f2a60efc4b09aa471"
 metafile = true
 
 [[files]]
