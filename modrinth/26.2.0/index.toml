@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "8d36286cfadc5655b86734c4fac2c75c94548a0fb6df7bdc79045960d149927c"
+hash = "9a3320cf786ec2c25693e0f691fd320fde7330a162743a5758f9c7bb4dba32ab"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "625c13487e01f8aaf1023ba7e48820bf9e389551162d681ed8d56b9c38e07fc3"
+hash = "d51a4742081f8bf4b8fdce74be188d8debef1dfd38d5c19c1814f3f22ae74a18"
 metafile = true
 
 [[files]]
@@ -72,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "7fa9592b9948b8809018a4e7c3ca7da4d19fc5ef8c03021414cb22ae0253f083"
+hash = "190f58c579ee41a23208bc49f37c3d1d5860a8e697f6f9c590a96a0abaeb9372"
 metafile = true
 
 [[files]]
@@ -117,7 +117,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "2fff689788e2214c897176418515f2aa832e4ea93dcd09d7947aa1072318db48"
+hash = "5b229e53ff4b700af0396c021d982ac8b10c10fe5869b4428039d7ec6c2b04f2"
 metafile = true
 
 [[files]]
@@ -207,7 +207,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica-server-paster.pw.toml"
-hash = "2b8db0a2422ecddeced671cf3787ce1f89b926da398874b3d68f79b513c0ff1c"
+hash = "7c8fa426cc0d4cedc7c7a9bcb88bfaefdf6b06bb9907ae3983ab0179a1030b11"
 metafile = true
 
 [[files]]
@@ -352,7 +352,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "d0b987a1acb5f111c75bc5455d7a5babcef109090c0975b398f045a1e4620ee9"
+hash = "5c2eac9538867632887ec1ab050f9dc5bba741d47ac8207e10324407fd287f4f"
 metafile = true
 
 [[files]]
@@ -388,6 +388,11 @@ metafile = true
 [[files]]
 file = "mods/worldedit-cui.pw.toml"
 hash = "f243f87c9bf699ed36abe7f10840f276dd7db5ff21027952d05d34f3df91e0b9"
+metafile = true
+
+[[files]]
+file = "mods/worldedit-hang-fix.pw.toml"
+hash = "f1ff464a0c91f9f2f6a360f82de8dbf4d4df3ed808061d0575278e116d6c8f8c"
 metafile = true
 
 [[files]]

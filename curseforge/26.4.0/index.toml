@@ -6,6 +6,11 @@ hash = "7274217fde04985c18affcbc6e85addcca6d8b7b8302dacf70d3ceaaa6a623ff"
 metafile = true
 
 [[files]]
+file = "mods/auth-me.pw.toml"
+hash = "30adb3ecae7aae826700e4e5327fd67901a352128b0fb205e6c6da2080ca0180"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "118162d3abd2d95e152563aa5060fc848cdeca42444873489218006931fe3ed8"
 metafile = true
@@ -17,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "eb9cd32d8b6d93240db7f2bec8a24dbc2fba633c996c75e11c66c9d238787086"
+hash = "d634e790b1ef572da23752fee748bec2324d0a346017a89d307bfdb1e1d67e3a"
 metafile = true
 
 [[files]]
@@ -27,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "e3f25af0894337a94ac309c55eeac12ae81223b26b5e16d865fc832842cba65c"
+hash = "11d11bc24c995bada8b4fadd95c72387373f07df729fe930eb57bafac66c51b0"
 metafile = true
 
 [[files]]
@@ -42,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "603bcc8d0df5f5f87d30b7ff90ebe92980932066ef9563f29eb75cf94e523d46"
+hash = "d7c076ccb661d5e240919a7eba709860e567417d9d89c14b4d4ff109126e50e1"
 metafile = true
 
 [[files]]
@@ -53,6 +58,11 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "e43cdb2a1f242bb60f6fd812ce89ad87290f0b9d201c8f881a71e0fe04f7def8"
+metafile = true
+
+[[files]]
+file = "mods/hold-that-chunk-v2.pw.toml"
+hash = "408133dbb9ab367a21af8f6fdc38879ad18289d1e4d2cc40368380deb3824f37"
 metafile = true
 
 [[files]]
@@ -81,13 +91,18 @@ hash = "59a3c4dd4cb24bae5034e69c68bbb6f96d907f17567f4076f84303738af12513"
 metafile = true
 
 [[files]]
+file = "mods/litematica-server-paster.pw.toml"
+hash = "ddd94868ae0304f6a22fd68fa69c466a3a2a299c575200dda158653ff9dcb5dc"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "53f3769af22e0e4e69175ddcc1b6ea5cdd1d79816e628765e33e23c260706d09"
 metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "05ee8b54f4e170e2824110808ca70fb81960b49bdf9f33af643729db77f59667"
+hash = "6ae6a91ba68a3a51b21ef5f4384128b41f39c69cc763e899362cf5a7030bef4d"
 metafile = true
 
 [[files]]
@@ -163,6 +178,26 @@ metafile = true
 [[files]]
 file = "mods/syncmatica.pw.toml"
 hash = "c6428e0a2ecf364e32c669f78ef5023ffa49728f507fbf59bc940b92f65b54dd"
+metafile = true
+
+[[files]]
+file = "mods/tweakermore.pw.toml"
+hash = "6b4862547cd3bebf570064c94ebda2e957cfbd7053df1bed9d8b65ed5237a4c2"
+metafile = true
+
+[[files]]
+file = "mods/viafabricplus.pw.toml"
+hash = "731ba9d610cf0e67f27c039f406cc09efd6860be83711639f3a884416fc625cd"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "1bbb6002b9b4e6f984cf0c0e9e98812a63311afa35a61fe961422540918614e4"
+metafile = true
+
+[[files]]
+file = "mods/worldeditcui-fabric.pw.toml"
+hash = "c44b2f0bff3bfd0c54efbd7e693a91854a3463beb539b69318fe079b0e2cbf1f"
 metafile = true
 
 [[files]]

@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "067f06b5e353ba2d24403134092cb7597912cd3df6cc795690e81e69f607f9d5"
+hash = "f8ece89e9cbd46cdbbd439d0d949e783e07c412d007f88e0bbce09e36f69fdab"
 metafile = true
 
 [[files]]
@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica-server-paster.pw.toml"
-hash = "5aea25e27f9b4302293cd4b2319fda388f402e86a94a58fb159168025396c48f"
+hash = "e83b7db04afc5e946c7937da4159310406a915a7ccc7fa1f44f8ef493eadb281"
 metafile = true
 
 [[files]]
@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "05ff82f16f780aff7c31abd28dc774064c798f8fbf20b969b8fb01c832bde064"
+hash = "1d865238927b5c3e78b1779ca854e4de4a0a621d80471640269d2cf3c4989d34"
 metafile = true
 
 [[files]]

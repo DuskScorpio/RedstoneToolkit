@@ -1,13 +1,13 @@
 name = "Litematica Server Paster"
-filename = "litematica-server-paster-v1.3.14-mc1.17.1.jar"
+filename = "litematica-server-paster-v1.4.0-mc1.17.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f2061d551b1cc91d75d16e6a317867f1a6b3ddb5"
+hash = "ceb55f067303273b3f3086f628bae40bcecace54"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8983858
+file-id = 10220998
 project-id = 760725

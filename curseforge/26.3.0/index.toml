@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "1f456e34e1af2d9e84150b5c2a40eb1a5909affbd52de982691628a9b42ab6e1"
+hash = "3e7abadf6deff910bcb66197d88586d776dcae4e8cd970d50a086947bfc6b830"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "87e6ee2940d55a8d8f4ccd7dc8ff2a31f434e9acbeb5b50244107bc6d38bae30"
+hash = "38589021a2ba1d5da5c3fd096f8d5d6f51e0cbf84cb2632c662787c88042879a"
 metafile = true
 
 [[files]]
@@ -82,7 +82,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "2c523743724035980541a6d81f8078231bc0b2955bd8432617c69c2aafb144a9"
+hash = "917e5c75180e704264465ce0ca68fc90e2c2c203964c145841b6a9504888a043"
 metafile = true
 
 [[files]]
@@ -157,7 +157,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica-server-paster.pw.toml"
-hash = "9596dc22108bdc41e43549a6036b06ee8969b097b84cd2a12dd29e4c9b7a6d05"
+hash = "11a169cec3193da69c7620d1f89cae20fcdf9a1ae153774097af446b8718b78c"
 metafile = true
 
 [[files]]
@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "0386f367cd6d153f7eca6fc4353a3d33153d8c3b7e5f22819f6026a253dd2c56"
+hash = "2091176e92523fdcb1bf161e90a732718400fdc06ad171b179f4d3742542c6f6"
 metafile = true
 
 [[files]]
@@ -277,7 +277,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "65db35f8b95dc46c1bfed4cc7eb7140f2f8cd1b219325fa4a6a92085007419d2"
+hash = "55c71add27aff1070786a06c60db6a3dad56cad644c4d37cdff1cdc87bd90a6b"
 metafile = true
 
 [[files]]
@@ -287,7 +287,7 @@ metafile = true
 
 [[files]]
 file = "mods/viafabricplus.pw.toml"
-hash = "facddb891cb29364780da4bf4b57de2394223c5ab0498ce161e342ffddbb82e2"
+hash = "a8b882e11eb3a3f05f01c41a8678caecbaef5dd54cb487c3a7fc1b920ad6a747"
 metafile = true
 
 [[files]]

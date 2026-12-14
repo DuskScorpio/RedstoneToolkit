@@ -1,13 +1,13 @@
 name = "Fabric API"
-filename = "fabric-api-0.169.0+26.3.jar"
+filename = "fabric-api-0.169.4+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/P7dR8mSH/versions/wlxCP3za/fabric-api-0.169.4%2B26.3.jar"
 hash-format = "sha512"
-hash = "de3cf06d71059aeaf57f8e24ef32ca32316ef0d97b499998797807c30d87509868dad221d752658d50f0a4940342cd4dbe11ded3aa7a04b8c9c3c2c2c86b6772"
+hash = "a6ac1670aedadd2abd16c50f96f9df762c4ad91755beadebac0e7f7b4fe000ddcb36b166825e10ba1b4049ec2547facc15320d03c7d8303768a7f2cf3af83f6f"
 
 [update]
 [update.modrinth]
 mod-id = "P7dR8mSH"
-version = "nhe4QKNC"
+version = "wlxCP3za"

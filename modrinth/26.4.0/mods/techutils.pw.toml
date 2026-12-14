@@ -1,0 +1,13 @@
+name = "Technical Utilities"
+filename = "techutils-0.8.4+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hNoAJSm7/versions/Z7onrKQI/techutils-0.8.4%2B26.4.jar"
+hash-format = "sha512"
+hash = "8d100f97fd4f8fcdf050d96c8b3bbdcacbaf398b5fc870e04f7ae5f2327bd3ebbae8d7ffd51c8bf3089b94f6a8fb6ac94516fa242f63ba39b26f09a6a7289ba8"
+
+[update]
+[update.modrinth]
+mod-id = "hNoAJSm7"
+version = "Z7onrKQI"

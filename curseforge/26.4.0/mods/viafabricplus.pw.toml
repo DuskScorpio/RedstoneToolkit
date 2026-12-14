@@ -1,0 +1,12 @@
+name = "ViaFabricPlus"
+filename = "ViaFabricPlus-5.2.0.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "91efe424f10e4b02b3af1d382bb9367cd89479e4"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10254283
+project-id = 830604

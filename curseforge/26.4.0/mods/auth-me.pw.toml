@@ -1,0 +1,13 @@
+name = "Auth Me"
+filename = "authme-fabric-9.3.0-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "21c1d33b6d8c9335220a7910d14f160a78697a4d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10233172
+project-id = 356643

@@ -1,13 +1,13 @@
 name = "TweakerMore"
-filename = "tweakermore-v3.33.2-mc1.18.2.jar"
+filename = "tweakermore-v3.34.0-mc1.18.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8b58ed78c330d5f7f243cd00bed60466cbbb2a77"
+hash = "191461e83c090bd6a82b76db95d14dc2061de91c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8771634
+file-id = 10252453
 project-id = 531235

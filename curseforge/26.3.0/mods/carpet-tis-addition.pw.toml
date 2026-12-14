@@ -1,13 +1,13 @@
 name = "Carpet TIS Addition"
-filename = "carpet-tis-addition-v1.85.0-mc26.3.jar"
+filename = "carpet-tis-addition-v1.85.1-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1550aee3bce0b9e46c0404f1b935420012473757"
+hash = "90f334aaf680b69c0f35765977f30824717a0c3e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10172221
+file-id = 10284757
 project-id = 397510

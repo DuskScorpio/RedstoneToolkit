@@ -6,6 +6,16 @@ hash = "27585c1a752b2121a59fab5154b8d9df7ed2c278a9637ee51dda1fad13b68d2e"
 metafile = true
 
 [[files]]
+file = "mods/auth-me.pw.toml"
+hash = "1cee74fdb799d99f9c46c8bc38709af26805dc53adc9cda3d192cc5aa0c2c127"
+metafile = true
+
+[[files]]
+file = "mods/axiom.pw.toml"
+hash = "b27dac2fd5c91d067bea3d479dff970b29a7e8c021a9a0e93169613329aa9d8c"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
@@ -17,12 +27,17 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "966e4789f3e703d7214d4b2c2ab60bca038543e0daf78aff35c5f950b5d05e71"
+hash = "9c17724d174d2783346f0ed8cd2a8718b25cb351c72471486ac9888099a8627c"
 metafile = true
 
 [[files]]
 file = "mods/carpet.pw.toml"
 hash = "10e5e3604b2739ad845dbf288f3cbd1d6bc37a1460aeab54de0fb7e40c17ad14"
+metafile = true
+
+[[files]]
+file = "mods/chunk-debug.pw.toml"
+hash = "3e0e3e1ed194f1543b7d0a1c4db892319ae9c96850b0af597e482ac7238f468f"
 metafile = true
 
 [[files]]
@@ -32,12 +47,12 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "2b11de6681e767c38524543dc14bff41cd7efab58160ef5251bb1f18b42cbe09"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
 
 [[files]]
 file = "mods/commandkeys.pw.toml"
-hash = "8bd21083cbe66be292ae52444d1ec088de0605edc210f8f6d9273d0b53f25158"
+hash = "7dd55e12f196223c092d0595f69631cdb5f04bf96aecaf2f53f8bc7f1f966847"
 metafile = true
 
 [[files]]
@@ -51,8 +66,18 @@ hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
 metafile = true
 
 [[files]]
+file = "mods/essentialaddons.pw.toml"
+hash = "77c9efc6c743322917148152e50f07ec245b08afcd03e5e52cc8c23015240bd7"
+metafile = true
+
+[[files]]
+file = "mods/essentialclient.pw.toml"
+hash = "1f925499a3d8bcec0dd75081a775a7e48dbc7dc687975379c7280ffd16cccbb5"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f6891e71bae72578e96113fb1aa00086f0b3cf0cbfb7cec3a3158a1163653191"
+hash = "135b96f5bb7e6d001f9977fa055fcfa5bc28970f19e903d02c77acf924157ab8"
 metafile = true
 
 [[files]]
@@ -61,8 +86,23 @@ hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/forcecloseworldloadingscreen.pw.toml"
+hash = "857e387f1d48b4200e3510d56c7f236e735f0cd0b41ec4d7a9649959b1ba4c85"
+metafile = true
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "63e9a871aec39c4be75d00325936d68be93b9feb65466f5592704ea6c9422459"
+metafile = true
+
+[[files]]
+file = "mods/hold-that-chunk-v2.pw.toml"
+hash = "e6db4bf772c98a26399b745cd824e17dc8ec856017bb49bac28f0a4a4f885830"
 metafile = true
 
 [[files]]
@@ -82,7 +122,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-scroller.pw.toml"
-hash = "86ef4721486d3ad0da8130cf521abb735f78ff1641ef3fcf2c07ff816a17388e"
+hash = "4010b1671705f20df39f7a21de38cde288601cef2cffe27424add5562dd1a4c4"
 metafile = true
 
 [[files]]
@@ -98,6 +138,11 @@ metafile = true
 [[files]]
 file = "mods/libjf.pw.toml"
 hash = "d75a7ecffcdbe7e5c4b6056375022756740aea66d4ca5be5af250e0858892fce"
+metafile = true
+
+[[files]]
+file = "mods/litematica-server-paster.pw.toml"
+hash = "1cb8e7e9a66472111c0a0b000c71aaa1bf4c0a02b905e2c447cbad6ef57399d9"
 metafile = true
 
 [[files]]
@@ -122,7 +167,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "c3461c1b99eed6c6d6bb5bcf6b51a5e571e588b16890b9d49dd27504b3644b7e"
+hash = "5f8a38f3bf3b7a8599b24d05a84100c418550cfdad4e3a394cc7380ed0f885d8"
 metafile = true
 
 [[files]]
@@ -138,6 +183,11 @@ metafile = true
 [[files]]
 file = "mods/nbt-autocomplete.pw.toml"
 hash = "f5d8613ced34476638e937165c29cf1639ad3cc5bf94e24b660c79e54e93ba8f"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "e906a45499d734015fbb408607e40ad7d3f5fe266a9f682718dce650dc6fe72e"
 metafile = true
 
 [[files]]
@@ -201,13 +251,43 @@ hash = "d5e19c415686067ea75715ccdb831814a1b85f5d46b9df3f2a60efc4b09aa471"
 metafile = true
 
 [[files]]
+file = "mods/techutils.pw.toml"
+hash = "95c96e776206675df63bf99ee1b35db0c1cb23eae968d2cafbfde1d98d487f75"
+metafile = true
+
+[[files]]
+file = "mods/tweakermore.pw.toml"
+hash = "a64df0c8800a7721bc5ab983afa332d833c20fe2961eeaeff9787f71457436bc"
+metafile = true
+
+[[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "4ff05ac2144d471e17cacbf195385ae9908f6091e3d1bd07d490b094ed1023b7"
+hash = "5d9f7fbef684d56187ae3da85b0891229657aa64170904c23404a644f8c07701"
+metafile = true
+
+[[files]]
+file = "mods/viafabricplus.pw.toml"
+hash = "094ed692d9f88db0f4b4ebf4480355a1caff16f86607f4b120a8b5ef5e4ad5c8"
 metafile = true
 
 [[files]]
 file = "mods/vkm.pw.toml"
 hash = "b4ee3d98a1aa7ac600eaa89667e4e7fc58f9f793c99e94cdcecf12130e4b0443"
+metafile = true
+
+[[files]]
+file = "mods/worldedit-cui.pw.toml"
+hash = "7d829607fea948b93c686dcffa361aa5cc19a385a407be89aa545f04d8f97e55"
+metafile = true
+
+[[files]]
+file = "mods/worldedit-hang-fix.pw.toml"
+hash = "f1ff464a0c91f9f2f6a360f82de8dbf4d4df3ed808061d0575278e116d6c8f8c"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "9f795521a1ce9152a9a39dea5d9fc872f5548a2cffb9b26661a8ca620b9dbada"
 metafile = true
 
 [[files]]

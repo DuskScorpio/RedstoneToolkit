@@ -1,12 +1,12 @@
 name = "ViaFabricPlus"
-filename = "ViaFabricPlus-5.1.4.jar.disabled"
+filename = "ViaFabricPlus-5.1.5.jar.disabled"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/rIC2XJV4/versions/SEqOLZ4C/ViaFabricPlus-5.1.4.jar"
+url = "https://cdn.modrinth.com/data/rIC2XJV4/versions/ddMWr0Wr/ViaFabricPlus-5.1.5.jar"
 hash-format = "sha512"
-hash = "fc3f60eb1df5a223789b986265932c30adee83baa2a191931abbd718f6bdbf5422b82584792fc84729a627a157857ad736f074fb09572938493f65e67141dfbe"
+hash = "908ad5f8b0de3d8df4eb59efb96bc06aab63c14979ff9bc89d0c0a608ea25d2f18474025237c7a4ec24a76a078d133d483e728fb77202ddd9da0df7342f7332f"
 
 [update.modrinth]
 mod-id = "rIC2XJV4"
-version = "SEqOLZ4C"
+version = "ddMWr0Wr"

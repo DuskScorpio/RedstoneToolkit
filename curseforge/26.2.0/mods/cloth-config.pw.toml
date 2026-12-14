@@ -1,13 +1,13 @@
 name = "Cloth Config API (Fabric/Forge/NeoForge)"
-filename = "cloth-config-26.2.155.jar"
+filename = "cloth-config-26.2.171.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "babcf16dbd15e09d326e21ffe85ab3f7d843ef9e"
+hash = "e9783ed95ab0b152b3aa3df8751c102e664f8573"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8269699
+file-id = 10271446
 project-id = 348521

@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "ff3b4c0177ecbf6c824ffe33e66b476a5d35b5d70e0a7b50d4c2a0e7bff72814"
+hash = "8e49464f6b445fd23a51178b37571e05f1366af72b7bde087aa7ddbfc076da22"
 metafile = true
 
 [[files]]
@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "982905cc7713fab806c186448f8dcca474ac92db35779aec91a9b7e1e41607a8"
+hash = "f43a3c98226f7cde4998abc60ccabbd3db8ff40cd80fc9fef018a5f68299315e"
 metafile = true
 
 [[files]]
@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
+hash = "83e0dd998deba82a665b4a49ed93f144cc2615d10489ce0b2ed75c96040de4f6"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
+hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
 metafile = true
 
 [[files]]
@@ -202,7 +202,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica-server-paster.pw.toml"
-hash = "2d5f351f2990c2f7e84fa6f9f110d33be142bbc1962d02fec6404948776c7bdb"
+hash = "a734e457a127ad7004d7b7d69e4b09833ef7246743f8918145f70d6a1a93f040"
 metafile = true
 
 [[files]]
@@ -227,7 +227,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "de91cbe1e4f63c3f240093ac13ad157bad374b1e72707e47175b6843ef276555"
+hash = "f68c04f2c9e9b86df2d9179e2a394b6e3974cf666aec7daa533c352f725c7042"
 metafile = true
 
 [[files]]
@@ -337,7 +337,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "4ad623f9d69130cfada2495b87771ae824638c4a1745c9b54c933e3543c7183e"
+hash = "c60a0f9b76d2164df0de97623954f07bef0a0721160a74ea8f7e58b5b67c38d6"
 metafile = true
 
 [[files]]
@@ -352,7 +352,7 @@ metafile = true
 
 [[files]]
 file = "mods/viafabricplus.pw.toml"
-hash = "7276b88259930bf85a92cc86b5301551913631e6afcfd7f0857714892ee40440"
+hash = "55f24fc551969a00e4ccde10b69ca7057141c280db4231588120869f75476f7e"
 metafile = true
 
 [[files]]
@@ -373,6 +373,11 @@ metafile = true
 [[files]]
 file = "mods/worldedit-cui.pw.toml"
 hash = "2af4ead18048f0f2098bd384af77ca4ad348bc9a860e2b8276436934aad5a5cd"
+metafile = true
+
+[[files]]
+file = "mods/worldedit-hang-fix.pw.toml"
+hash = "f1ff464a0c91f9f2f6a360f82de8dbf4d4df3ed808061d0575278e116d6c8f8c"
 metafile = true
 
 [[files]]

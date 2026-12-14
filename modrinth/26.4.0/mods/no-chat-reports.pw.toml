@@ -1,0 +1,12 @@
+name = "No Chat Reports"
+filename = "NoChatReports-FABRIC-MC26.4-v2.22.0.jar.disabled"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qQyHxfxd/versions/WLLkkqgS/NoChatReports-FABRIC-MC26.4-v2.22.0.jar"
+hash-format = "sha512"
+hash = "f19cc8a6bad6b508d8880ac385b3f04b60ef166b93757f8caafbe5bb111c29da251f0c760de91399ee9aa6c1106740ddd276410435e47898b8eb8bd833ad42a4"
+
+[update.modrinth]
+mod-id = "qQyHxfxd"
+version = "WLLkkqgS"

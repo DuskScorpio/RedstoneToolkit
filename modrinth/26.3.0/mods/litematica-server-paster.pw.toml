@@ -1,13 +1,13 @@
 name = "Litematica Server Paster"
-filename = "litematica-server-paster-v1.3.14-mc26.3.jar"
+filename = "litematica-server-paster-v1.4.0-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/HCbarMw6/versions/766FLe1j/litematica-server-paster-v1.3.14-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/HCbarMw6/versions/3JSN6HPG/litematica-server-paster-v1.4.0-mc26.3.jar"
 hash-format = "sha512"
-hash = "2c8238421af729d571b8bf104b96f8347e5cf4651671d44ca46a805aaf7f4005801ff08c13eba380c1ed99a6d75cbde5d0577e9eab067cb3caa6e51c6ef72290"
+hash = "ac924fa9824af55a25481d858b10a919a368dad148330080b4791951d5bf0fff423b17b4325d0f9beb39404d306a48bd0640d31b3ab8869e0fba20e8dba74ae6"
 
 [update]
 [update.modrinth]
 mod-id = "HCbarMw6"
-version = "766FLe1j"
+version = "3JSN6HPG"

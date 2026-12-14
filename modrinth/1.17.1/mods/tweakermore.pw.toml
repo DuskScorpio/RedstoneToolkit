@@ -1,13 +1,13 @@
 name = "TweakerMore"
-filename = "tweakermore-v3.33.2-mc1.17.1.jar"
+filename = "tweakermore-v3.34.0-mc1.17.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/GBeCx05I/versions/A1jevI2O/tweakermore-v3.33.2-mc1.17.1.jar"
+url = "https://cdn.modrinth.com/data/GBeCx05I/versions/dEXCUSJs/tweakermore-v3.34.0-mc1.17.1.jar"
 hash-format = "sha512"
-hash = "9e214e2deec1707eb3938f407c6afe76d706b006565d2f6cc37a6a2e05732af39239995e0b5878a14552bd4716ef7fe09646a3eceb07452dc36d0a0c75ed9de8"
+hash = "afb18df6b7a205c17f0dd3acdbd468da624209cc109a07e7920028acc35cbd08fa19e9f01d8077600d80ea781c2046a070806fd8df51de22bca7209d1e902ed1"
 
 [update]
 [update.modrinth]
 mod-id = "GBeCx05I"
-version = "A1jevI2O"
+version = "dEXCUSJs"
