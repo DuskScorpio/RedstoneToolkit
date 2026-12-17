@@ -1,0 +1,13 @@
+name = "Packet Fixer"
+filename = "PacketFixer-fabric-3.3.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6875a1e9f40ee4ffbc49f787af455ba2649126a9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10140227
+project-id = 689467

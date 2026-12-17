@@ -1,0 +1,13 @@
+name = "Lithium (Fabric/NeoForge)"
+filename = "lithium-fabric-0.27.1-mc26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "990e22075068ae96cbf3c2f4400fd8e1fc893f64"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10387707
+project-id = 360438

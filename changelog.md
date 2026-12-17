@@ -1,6 +1,6 @@
 ## News
 
-- Added 26.4.1-rc-1
+- Added 26.4.1
 - Added AsyncParticles
 - Added EntityCollisionOptimizer
 - Added newly compatible mods to:

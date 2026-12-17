@@ -1,0 +1,12 @@
+name = "ScalableLux"
+filename = "ScalableLux-fabric-mc26.4.1-0.3.0-alpha.0.11-all.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "85d2afad4b5523bcff7fa9d1de93918b72829a07"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10387123
+project-id = 1055925

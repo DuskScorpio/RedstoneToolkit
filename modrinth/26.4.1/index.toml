@@ -2,10 +2,65 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "a32a22b556167c6dbc7a48d300b479fce598d36d1f89c68495145d50f550c3d3"
+hash = "b374d47bbe29358e22c168e184b351011bd9b48b64231e01a926b8725cfeadab"
+metafile = true
+
+[[files]]
+file = "mods/client-commands.pw.toml"
+hash = "0d1dc3a4e60d9252540e5d1b60a7eec12ec311f2ebed3c7eeb7aaf14c7e7eccd"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "135b96f5bb7e6d001f9977fa055fcfa5bc28970f19e903d02c77acf924157ab8"
+hash = "8e95af7846a17b79c449a7e4770bd2096ce43e743c82dd4b294123bb182703ab"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "61dc7b7f1bd170711d7940215bf16015ec13822444f372429dde9f41a4becc81"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
+metafile = true
+
+[[files]]
+file = "mods/obe.pw.toml"
+hash = "a649b67bf30199fa1b677c1a9443db5ef2b7fc9e4d4d7f1865ce209f3032556a"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "eef33ef9cc89472f587c61c10f1155f13cb83c4849e126b3ae9f7619e7b6e172"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "7fcbffba8edce26cc78e7bdef68fb06c5f2e1738cd8deff91cbc85b7829088c4"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/sound-controller.pw.toml"
+hash = "f14d2fd95bfa1b3e96a32478e5afa4a9b3610ba73e0d7421a7e74ba4df4b081a"
 metafile = true

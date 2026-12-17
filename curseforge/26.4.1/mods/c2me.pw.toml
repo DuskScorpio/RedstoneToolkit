@@ -1,0 +1,12 @@
+name = "Concurrent Chunk Management Engine"
+filename = "c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c3a6d76b4d62cc8531f98218e647ac55c55ccd1c"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10387220
+project-id = 533097

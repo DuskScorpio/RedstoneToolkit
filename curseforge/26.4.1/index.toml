@@ -1,2 +1,56 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/c2me.pw.toml"
+hash = "baf775e1ed395d84b02c3dc8c3c443fcb5e0b79324f885e1c4075e78fce17abd"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "4165433f8d4dc4dd92fd2f7a08c2614e2e6cc10cddcbd10ec268e2778315f76b"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "64f9adbe3ad6039a967a8daada968e2f9105a9b56077f1aca42c09e33d3404f2"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "05aa342aa86fcb98660e9740e7eda7db6f73f86dcfcef7c0393741cc5ba3e86a"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "828f0cbc58745f4a1dd2dc5b6578a1f21008e7481eed32f6ba54917f7416132c"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "fcee5604181fbad6538231a3f3256d515f0c98fedf872e912f3407c63810563b"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "d22078b9561f6f849b0db7eed983e260ce6e959b9b3d80117b1732df04dec78a"
+metafile = true
+
+[[files]]
+file = "mods/obe.pw.toml"
+hash = "b25a9434d6899223603f8fc782b9f30e560a3bf6961598fabde4b212da51dbe3"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "e965fe5e11c87733fc1edcc2d37fd25a7b27770e305c522707edbc625c4bd761"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "156031bc604944813aab4992ad2c28ccd678d1b3c3ab0702e9737fdefacebbfc"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "7ec4f8c0036ccdfe95dcde9308a95a41eb82691f7cf050493f1e2c4a90adc67d"
+metafile = true

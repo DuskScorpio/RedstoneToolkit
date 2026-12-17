@@ -1,0 +1,13 @@
+name = "clientcommands"
+filename = "clientcommands-2.17.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7Coz83fv/versions/IukIhRq4/clientcommands-2.17.2.jar"
+hash-format = "sha512"
+hash = "a1d839d7dc2ae6e296ed6b3c8e714c55e68c180266a83fda6f93de9194e867feb1a664e2f7759a540936448f607a7f1256bf2889eae76f30a82b0b772adb9ff1"
+
+[update]
+[update.modrinth]
+mod-id = "7Coz83fv"
+version = "IukIhRq4"
