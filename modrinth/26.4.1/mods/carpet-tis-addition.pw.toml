@@ -1,0 +1,13 @@
+name = "Carpet TIS Addition"
+filename = "carpet-tis-addition-v1.85.2-mc26.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jE0SjGuf/versions/xzIQiKBL/carpet-tis-addition-v1.85.2-mc26.4.1.jar"
+hash-format = "sha512"
+hash = "ecfe03a6e585196942aac35c77a184d0da48bc3cf18ea6c09e55fe85ab0b5b2480470a33f7f581d70178226c18091bae99f824e2471897daad0c737fd4e6a461"
+
+[update]
+[update.modrinth]
+mod-id = "jE0SjGuf"
+version = "xzIQiKBL"

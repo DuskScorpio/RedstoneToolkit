@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "79c3573ad3d3fbe7be0321ddda0fcb8da55b9e8f59309366449578042c84e90d"
+hash = "1b789cd162dade4433d97dfdc839dade20289234864dbbec23023695805d0f58"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "bf284e6ed6970112afb9253d06052c773eab43e4d5c7b1efcd1ecea87a952901"
+hash = "be7d30e86494d6c3a8130516c449157152594c5a40a75b560e0f407d23f51989"
 metafile = true
 
 [[files]]
@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "f7361330fedca7257ffdfc46a55eea49c01941642a3e332d8b8da90aefdd0136"
+hash = "8fcb0a8a33fbcfbec2db492f04ac503154359523a3551b525b45f23d5f49c78a"
 metafile = true
 
 [[files]]
@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "59d8a7808f69deae5bc1c17ed2db6c28cb231398681f6f7902ae7e92da229e1a"
+hash = "b06c0c7bbbb448632da443f5e3ff58d858e9056ae609e3796f887991d86a7f56"
 metafile = true
 
 [[files]]
@@ -192,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "130ace54bec945935d8a778f980821a07930a7d70103afdce6a75385abf37636"
+hash = "c0d57f51850ccbe845c0c2d682ae20a5a4ae8766a5d2c4ffa5faacf962ffe856"
 metafile = true
 
 [[files]]
@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "fe04009cd09a5be5ca3f704c2d8c6a07b1088181c3e04187dc2148e49a271f69"
+hash = "fdc00e4c9b0fad6b6d21b438168e840d8a007b75ebc417ca00f4339a4190196b"
 metafile = true
 
 [[files]]

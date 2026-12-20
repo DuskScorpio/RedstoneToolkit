@@ -1,0 +1,12 @@
+name = "WorldEdit CUI (Fabric)"
+filename = "WorldEditCUI-26.4-01.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9eac02b3b960c2eca5270edd3d98096f40cd09f2"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10214973
+project-id = 402098

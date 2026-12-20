@@ -1,12 +1,12 @@
 name = "Cubes Without Borders"
-filename = "cwb-5.0.0+1.17.0.fabric.jar.disabled"
+filename = "cwb-5.0.1-1.17.0.fabric.jar.disabled"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "80d58e06307b98a30f8a5728a8e169d0aa79f859"
+hash = "1bea97da5e029c3ec163ae8e9fb82a0c13b958ad"
 mode = "metadata:curseforge"
 
 [update.curseforge]
-file-id = 9308972
+file-id = 10403584
 project-id = 975120

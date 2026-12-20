@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "f43a3c98226f7cde4998abc60ccabbd3db8ff40cd80fc9fef018a5f68299315e"
+hash = "267b3010720bc10279b66f844c40733eb220c7a7c2f94ae362f2438e12f8e39f"
 metafile = true
 
 [[files]]
@@ -87,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "d2cef135dc8d0becb862224b7096d6708a521078181ff149b82c84f3ba17cf0b"
+hash = "567c9ba23b35e1696891c707aa78e42459d20e08e3297f58dbc5e42f468da8e6"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
 metafile = true
 
 [[files]]
@@ -167,7 +167,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
+hash = "640dda7b799a6ac12a7c78878faf1cfcaa5c8bd1bff5135a245c1bb1a968ca44"
 metafile = true
 
 [[files]]
@@ -187,7 +187,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "66b2458cdd67910f0d12163ea71968471cafb6452c279c599a662317a7645234"
+hash = "3d12f7f1d9540df394a71d460cc374d46a829e8390b9071ca956aa91b95476f4"
 metafile = true
 
 [[files]]
@@ -257,7 +257,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "f1571cd239395196f549ea503dda7b563cb48e8e0e63670c64f66773064b460f"
+hash = "ffd6dbccd58a7428889ef634a3ba5580e0be24cf871d8bc39ecba4bc065bf1ce"
 metafile = true
 
 [[files]]
@@ -367,7 +367,7 @@ metafile = true
 
 [[files]]
 file = "mods/wikirenderer.pw.toml"
-hash = "2f6a7645e5ebef530b25f0b66bf0562f6a86904c496f27b43f1e27bb856d89e2"
+hash = "9ee43b26cdfce0aee360db21d646be81108a18ea610868da9099525c2648cd84"
 metafile = true
 
 [[files]]
@@ -402,7 +402,7 @@ metafile = true
 
 [[files]]
 file = "mods/zfastnoise.pw.toml"
-hash = "37ef000a222ca997af5e219e79f0725db78fe21e09d4adca187adf3e9ccd2981"
+hash = "5694b98e940a16428c3381cf086fee94a6d20b97751f03dd657f6ae7e10b4f3f"
 metafile = true
 
 [[files]]

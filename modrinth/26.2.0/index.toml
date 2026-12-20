@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "d51a4742081f8bf4b8fdce74be188d8debef1dfd38d5c19c1814f3f22ae74a18"
+hash = "7ebdbda12691eab0d4caeb509cae4226cf89d7c4fbbf94d938ac3fac89dd071b"
 metafile = true
 
 [[files]]
@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "6dda8c8ad5b016a997ab76800f146feedb3762930e3ff9d8c11a7c3baf3421d5"
+hash = "7ef877ac10ce92fb8c83fabd21de1c116aa5df7b59359ce9dc584433bebe6d33"
 metafile = true
 
 [[files]]
@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "fcd0dedf8a47b5e5e298cb9e26fe8f9bb3be8ac892e7ad238f8f781c0faaf2bd"
+hash = "a7fa0f823aaeb1ee062e91f24f74c78a827eb13316d3fe030b7384b37246e53a"
 metafile = true
 
 [[files]]
@@ -192,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "f3c7ce4714f71b5d95212230d2d52544eb43723bc4664decb250b89dd52593af"
+hash = "b61a4cd5083253bec1d8e93b403ca43b1ab95564435080e724413a0dcbd3dab2"
 metafile = true
 
 [[files]]
@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "a277e7f7d087a1bf03ddce54963ba9bc341c5fc588b9c6b10a3f2cc3ee2be2c0"
+hash = "3471f1bce01ad2ff33c4eed8e4ad5349c61eebd5f7e7aee543af791c032fa8c1"
 metafile = true
 
 [[files]]
@@ -382,7 +382,7 @@ metafile = true
 
 [[files]]
 file = "mods/wikirenderer.pw.toml"
-hash = "0c6d73c04f3646812096f5d73d60feffb4b51379284844ffa9392b8b0ffd8150"
+hash = "ee05af05db307008ad0d26d93d7b1fee0d2f57c7c162ef93bf306b4a77b19d0e"
 metafile = true
 
 [[files]]

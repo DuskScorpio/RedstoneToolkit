@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "63eef74c412eb2511cfaf960fcca0eecb1f7104bcf07adca7e68762d55734b58"
+hash = "b6c5092f28bd2da41cfbbe37e5ecc6dc0cf2a46d3a09b8ce2deb6c2ab218daf7"
 metafile = true
 
 [[files]]
@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "15f11ba98dfd895d1748c812c48e8b8b308aa656523f48724332da113d539547"
+hash = "959b29ebabacf3a31a26367b64496b1fbd3786f503e42458d1d5ff0d179b2703"
 metafile = true
 
 [[files]]
@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "685c34cbd7b1b6893120485227af33b96c315ac02f05d09f99d60333fb6e34c5"
+hash = "7efbd38c746a88f6155d10550e2a77002eec58e033b0ea7f3ffe1180c9987aa7"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "IBCarpet"
+filename = "ibcarpet-26.4.1-26.12.19.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/dZhnUIjT/versions/IjZEFN7D/ibcarpet-26.4.1-26.12.19.jar"
+hash-format = "sha512"
+hash = "e6a985b96c1d0ce8d7ece81447470d701acf4e7fff4fbfde54ccf7454c1a09aea0dd40c91b8e4c81e5fc51e1bad4b37e0a2029fe7331743690f8a5e96615d1f7"
+
+[update]
+[update.modrinth]
+mod-id = "dZhnUIjT"
+version = "IjZEFN7D"

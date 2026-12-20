@@ -1,13 +1,13 @@
 name = "Syncmatica"
-filename = "syncmatica-fabric-26.4-0.3.21.jar"
+filename = "syncmatica-fabric-26.4.1-0.3.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bfneejKo/versions/cSox2CYJ/syncmatica-fabric-26.4-0.3.21.jar"
+url = "https://cdn.modrinth.com/data/bfneejKo/versions/5TumDbv6/syncmatica-fabric-26.4.1-0.3.21.jar"
 hash-format = "sha512"
-hash = "125f0544a5bf6170c841570802b1f4855ee2f97621fb92757ef6e8163f8c552075c0cdab7c30ddc0a92784042e5b41567dcf617346c63a210a36e2243316f808"
+hash = "2574724de1484bd0ccc71e187c90eaf43ec51c0a9a7a200bd357eeefbacb19002427d4a27a738d43ca36a5c551739825a1718babe856ecfb5f8a9c60c9d01972"
 
 [update]
 [update.modrinth]
 mod-id = "bfneejKo"
-version = "cSox2CYJ"
+version = "5TumDbv6"

@@ -1,0 +1,12 @@
+name = "Cubes Without Borders"
+filename = "cwb-5.0.1-26.3.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "89051995b7ee6d6f6868b9dd1456c8b554198679"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10403594
+project-id = 975120

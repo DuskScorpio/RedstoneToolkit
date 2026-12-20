@@ -1,13 +1,13 @@
 name = "Fast Noise"
-filename = "zfastnoise-1.1.3-26.3.jar"
+filename = "zfastnoise-1.1.4-26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6952f99e597dfc670bd35fde4d3e85dc1638bbfa"
+hash = "18991db6a8b84e38f35aaf23711b6cdc6a28c920"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9586866
+file-id = 10353407
 project-id = 1460602

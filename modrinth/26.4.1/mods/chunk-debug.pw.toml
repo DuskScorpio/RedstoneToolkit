@@ -1,0 +1,13 @@
+name = "ChunkDebug"
+filename = "ChunkDebug-2.10.0+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zQxjhDPq/versions/IXjjISEd/ChunkDebug-2.10.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "61d59e6f862fb44117b3664b820825659ac6a32edfe0ea62deff76d8586fb850ef5057d92a9c49e551484955311b484b534cd80713ab6a1c705853e8bb95253c"
+
+[update]
+[update.modrinth]
+mod-id = "zQxjhDPq"
+version = "IXjjISEd"

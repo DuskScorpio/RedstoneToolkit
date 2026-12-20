@@ -1,0 +1,12 @@
+name = "Inv View"
+filename = "InvView-1.4.23-26.4+.jar.disabled"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/jrDKjZP7/versions/QbVdAhjA/InvView-1.4.23-26.4%2B.jar"
+hash-format = "sha512"
+hash = "eaf8f09cb0453e3848b09655e96b27a78d1b29ee8f7d9fd77061af51b3831b2eeb0a735808c1d4a2495a22bf27f25c50418c97f90d946e25f28a973e68c071c3"
+
+[update.modrinth]
+mod-id = "jrDKjZP7"
+version = "QbVdAhjA"

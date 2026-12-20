@@ -1,0 +1,13 @@
+name = "Carpet"
+filename = "fabric-carpet-26.4.1+v261219.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TQTTVgYE/versions/3vL3AIxh/fabric-carpet-26.4.1%2Bv261219.jar"
+hash-format = "sha512"
+hash = "0c57e34ba36c529a62d82d309c4446a4a425b8637a8788aba54623f42d20c0ba3d76beeeb23e27475bf9d6b4cca34e4b180875173b00052865693c22729f3b88"
+
+[update]
+[update.modrinth]
+mod-id = "TQTTVgYE"
+version = "3vL3AIxh"

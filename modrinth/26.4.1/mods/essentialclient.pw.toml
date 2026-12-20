@@ -1,0 +1,13 @@
+name = "EssentialClient"
+filename = "EssentialClient-2.9.1+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sH0dfrKf/versions/MJQqQPL5/EssentialClient-2.9.1%2B26.4.jar"
+hash-format = "sha512"
+hash = "7d9666024a0db406c29de183b275ccc3b586a8007b6b9b9383faee4ea647296910362740e49a4434a23fa2a21903f3d2b0b04e470a325ae753cf08e75797fdf1"
+
+[update]
+[update.modrinth]
+mod-id = "sH0dfrKf"
+version = "MJQqQPL5"

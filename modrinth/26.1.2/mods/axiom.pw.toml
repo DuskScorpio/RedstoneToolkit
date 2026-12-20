@@ -1,12 +1,12 @@
 name = "Axiom"
-filename = "Axiom-6.1.5-for-MC26.1.jar.disabled"
+filename = "Axiom-6.2.1-for-MC26.1.jar.disabled"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/N6n5dqoA/versions/b4kwO4nc/Axiom-6.1.5-for-MC26.1.jar"
+url = "https://cdn.modrinth.com/data/N6n5dqoA/versions/lkMNn1Ek/Axiom-6.2.1-for-MC26.1.jar"
 hash-format = "sha512"
-hash = "f9b947365448d35f9e51e976781d05a66879976a92d99408648547fab3b3fe5cee20e428730b14d5400f94571fc78cddeed464a00004cce95eab78eed1742df6"
+hash = "66cd64005eca14e5ec30a78c0c6ffd36a3780220916c34b1c7ab08eab2d35333b769c5f5c4d122f149d4fb24927e323a7d2524d1662ca0c9a00510f7c83d31f4"
 
 [update.modrinth]
 mod-id = "N6n5dqoA"
-version = "b4kwO4nc"
+version = "lkMNn1Ek"

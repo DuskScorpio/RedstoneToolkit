@@ -1,0 +1,12 @@
+name = "ViaFabricPlus"
+filename = "ViaFabricPlus-5.2.1.jar.disabled"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rIC2XJV4/versions/thko0L7G/ViaFabricPlus-5.2.1.jar"
+hash-format = "sha512"
+hash = "27b9eb851f65bc858e6724025af6f915a5ba1bdc15d9e8e431ddcc9ab63156d0223e3e80337d3b3f920b76da535db97c31192207c027f614cbd3453b30d581c0"
+
+[update.modrinth]
+mod-id = "rIC2XJV4"
+version = "thko0L7G"

@@ -1,0 +1,13 @@
+name = "Carpet TIS Addition"
+filename = "carpet-tis-addition-v1.85.2-mc26.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ad86d335e8108803e14972d2bce72349ce21dd88"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10450297
+project-id = 397510

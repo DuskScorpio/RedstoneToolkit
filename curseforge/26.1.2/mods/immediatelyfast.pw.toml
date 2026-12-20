@@ -1,13 +1,13 @@
 name = "ImmediatelyFast"
-filename = "ImmediatelyFast-Fabric-1.15.3+26.1.jar"
+filename = "ImmediatelyFast-Fabric-1.15.4-26.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0bc5865bcb7f2f09d85559a58fccddcfd335f44d"
+hash = "87bbbd24853f863bcb08cf0424daeb3485797430"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8348738
+file-id = 10309769
 project-id = 686911

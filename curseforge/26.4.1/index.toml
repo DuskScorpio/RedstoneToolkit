@@ -1,8 +1,38 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "e3bc23e95bab93264aac8a7305ea36afff849900a05668c4249010ae189ff065"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "118162d3abd2d95e152563aa5060fc848cdeca42444873489218006931fe3ed8"
+metafile = true
+
+[[files]]
 file = "mods/c2me.pw.toml"
 hash = "baf775e1ed395d84b02c3dc8c3c443fcb5e0b79324f885e1c4075e78fce17abd"
+metafile = true
+
+[[files]]
+file = "mods/carpet-tis-addition.pw.toml"
+hash = "0c664e6b169ec2d34714851812f1bc21cb894442e02f8e0dece9f0aad4186eb6"
+metafile = true
+
+[[files]]
+file = "mods/commandkeys.pw.toml"
+hash = "07f4b0811df0579b9a3d42b3dd87f9bb71af7ab73bc561379c0522f2e9c18cc9"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "bf332435880dd27f56dbde562c3368d126c822127aef953f857eb07b197070a3"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "fc905b55808e652799cd0c8b27d98623ba64c21b35a8fd10219d8f47a311c71d"
 metafile = true
 
 [[files]]
@@ -12,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "64f9adbe3ad6039a967a8daada968e2f9105a9b56077f1aca42c09e33d3404f2"
+hash = "4035c7137fc6b3ede847d5b992b344ef5efd34101f0f180e752afc4919574f58"
 metafile = true
 
 [[files]]
@@ -26,8 +56,23 @@ hash = "828f0cbc58745f4a1dd2dc5b6578a1f21008e7481eed32f6ba54917f7416132c"
 metafile = true
 
 [[files]]
+file = "mods/inv-view.pw.toml"
+hash = "8a8609612056e0f3b6cf4998b173ce55065bf879299291d860d7e74e0cc7ed6c"
+metafile = true
+
+[[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "fcee5604181fbad6538231a3f3256d515f0c98fedf872e912f3407c63810563b"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "0a324288acd9d9cf4d6cd463d772844a1facaa44545b441dc7e6dc7e817ee9d2"
+metafile = true
+
+[[files]]
+file = "mods/libjf.pw.toml"
+hash = "d2415c5f2a1a1ea70e12392d55764396bd3235c3d1754afaaa1cc7481b86c6a2"
 metafile = true
 
 [[files]]
@@ -36,8 +81,23 @@ hash = "d22078b9561f6f849b0db7eed983e260ce6e959b9b3d80117b1732df04dec78a"
 metafile = true
 
 [[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "6ae6a91ba68a3a51b21ef5f4384128b41f39c69cc763e899362cf5a7030bef4d"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "1f459439d1544fc0936cbd2bb9ad3d516a4060a66b137d279f459258334226dc"
+metafile = true
+
+[[files]]
 file = "mods/obe.pw.toml"
-hash = "b25a9434d6899223603f8fc782b9f30e560a3bf6961598fabde4b212da51dbe3"
+hash = "04497b57f89dfca5c2b90b889f93f4554530add7581578014b9e43be6f0b487e"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "14ed830600ee191d5aaab122c577f282acc7443e77095d4e5e1bd99dc4d56525"
 metafile = true
 
 [[files]]
@@ -46,11 +106,51 @@ hash = "e965fe5e11c87733fc1edcc2d37fd25a7b27770e305c522707edbc625c4bd761"
 metafile = true
 
 [[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "665719f16dd71d3a428ebccd8307158dea97e34c657a048dc51430a8e1f36164"
+metafile = true
+
+[[files]]
+file = "mods/respackopts.pw.toml"
+hash = "53008d9061584017b5ef84ceddcee33cca82bcc12aec8552596c499c7cd15b68"
+metafile = true
+
+[[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "156031bc604944813aab4992ad2c28ccd678d1b3c3ab0702e9737fdefacebbfc"
 metafile = true
 
 [[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "6eadac55e7154f94a6057180c4a90fa9d0b784e9b3dc2d0fb6984f62230ff9e8"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "7ec4f8c0036ccdfe95dcde9308a95a41eb82691f7cf050493f1e2c4a90adc67d"
+metafile = true
+
+[[files]]
+file = "mods/syncmatica.pw.toml"
+hash = "7028def15853571703ec4b8e51ee50b9322eba0fe267157718aa644c275b1b00"
+metafile = true
+
+[[files]]
+file = "mods/viafabricplus.pw.toml"
+hash = "3e80e891c8b84fd4a7caaf74fac96f573a28f87f1818a10fd9c3b5dd4099f189"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "1bbb6002b9b4e6f984cf0c0e9e98812a63311afa35a61fe961422540918614e4"
+metafile = true
+
+[[files]]
+file = "mods/worldeditcui-fabric.pw.toml"
+hash = "c44b2f0bff3bfd0c54efbd7e693a91854a3463beb539b69318fe079b0e2cbf1f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/redstone-tweaks.pw.toml"
+hash = "fc2ad89eaabb698bfb15739fe87695c6ca34f481bcc1a8108fad4e801b29688c"
 metafile = true

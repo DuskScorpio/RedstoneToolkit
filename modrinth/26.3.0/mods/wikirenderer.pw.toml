@@ -1,13 +1,13 @@
 name = "WikiRenderer"
-filename = "wikirenderer-2.6+26.3.jar"
+filename = "wikirenderer-2.6.1+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7x65n82E/versions/bLDOb9ya/wikirenderer-2.6%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/7x65n82E/versions/jJFuZFUB/wikirenderer-2.6.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "c70aec79f9ed8e1513171d770e51b9590159f253fdb8fe7b23cc4e7cce49dd96676ce2a0bbf629f19c31a98d72c6a6fa3cf2cbed997d9bdb25f6fb045dcc35f0"
+hash = "f719b89004990ffe0d3c1326ca4b995200a9142ed563208b28e97a3c0d49670d189d1f098ca49e70d894adc81f493d430a4cf901cb9728403d86390225395d84"
 
 [update]
 [update.modrinth]
 mod-id = "7x65n82E"
-version = "bLDOb9ya"
+version = "jJFuZFUB"

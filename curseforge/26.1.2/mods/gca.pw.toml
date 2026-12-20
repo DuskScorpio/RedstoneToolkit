@@ -1,12 +1,12 @@
 name = "GugleCarpetAddition"
-filename = "gugle-carpet-addition-v2.12.10+build.105.jar.disabled"
+filename = "gugle-carpet-addition-v2.12.11-build.107.jar.disabled"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e06bbbde9ac98b435201d95616ed0dc2dc622ea4"
+hash = "55019124fc0b472345200b77df136949f5a34b3e"
 mode = "metadata:curseforge"
 
 [update.curseforge]
-file-id = 9318846
+file-id = 10319706
 project-id = 662867

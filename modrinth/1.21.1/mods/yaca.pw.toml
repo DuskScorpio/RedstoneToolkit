@@ -1,13 +1,13 @@
 name = "YetAnotherCarpetAddition"
-filename = "yetanothercarpetaddition-v1.3.10.1-mc1.21.1-SNAPSHOT.jar"
+filename = "yetanothercarpetaddition-v1.3.10.2-mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Iib8xwCx/versions/qYdw74sQ/yetanothercarpetaddition-v1.3.10.1-mc1.21.1-SNAPSHOT.jar"
+url = "https://cdn.modrinth.com/data/Iib8xwCx/versions/oIbpyyTz/yetanothercarpetaddition-v1.3.10.2-mc1.21.1.jar"
 hash-format = "sha512"
-hash = "98ab53cbe9cc51c9c8b6c759b899006472f94eab63f39bd5b597c44cff468d6921a8ce23893a639c7781e6f2e0a1a6992c700f8ab382b231cc62ee7b54b725bc"
+hash = "d6366e2d48ee61d677415189af7f6c5d52e5512fe20edaed57ad9f7f7b9eed5504eead1e4fffbe522a7c9d76802d04a5293ffd86a194cd70a62226e323cb6a90"
 
 [update]
 [update.modrinth]
 mod-id = "Iib8xwCx"
-version = "qYdw74sQ"
+version = "oIbpyyTz"

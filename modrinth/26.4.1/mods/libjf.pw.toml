@@ -1,0 +1,12 @@
+name = "LibJF"
+filename = "libjf-26.4.3.jar.disabled"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WKwQAwke/versions/rqb3oRVK/libjf-26.4.3.jar"
+hash-format = "sha512"
+hash = "76d02564589d1b83f97c8c1776305701b0beec396f79ce79496dc404fa701d3414a9505ac63350b06277a8d4bc5c58c13da40b5b7409bdc0b0220666268e7af7"
+
+[update.modrinth]
+mod-id = "WKwQAwke"
+version = "rqb3oRVK"

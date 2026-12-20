@@ -1,0 +1,12 @@
+name = "LibJF"
+filename = "libjf-26.4.3.jar.disabled"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b6868463b7d5b54e7962ef054a0f9e56b6b4dcc8"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10418096
+project-id = 482600

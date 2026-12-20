@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "6089e9bec6ba55c71419cf6731e1dddae5c1908846b879f53dfdf0625f958331"
+hash = "c40d7f357d224c2906b02845fa831d3314ba3e9d3688375af22be2cf9cf68dec"
 metafile = true
 
 [[files]]

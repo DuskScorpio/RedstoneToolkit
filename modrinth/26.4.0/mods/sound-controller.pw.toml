@@ -1,0 +1,12 @@
+name = "Sound Controller"
+filename = "soundcontroller-1.4.1-mc26.4-fabric-neoforge.jar.disabled"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uY9zbflw/versions/QVNG8KGq/soundcontroller-1.4.1-mc26.4-fabric-neoforge.jar"
+hash-format = "sha512"
+hash = "f141bd62f9967d88d4606e968fac2641c8841bed31c05ee4bf94c13785e5b9a2d8e30050d9e301c57b7965125ee9760675c21a408a12e8eb55c4b6367173fb72"
+
+[update.modrinth]
+mod-id = "uY9zbflw"
+version = "QVNG8KGq"
