@@ -1,13 +1,13 @@
 name = "Technical Utilities"
-filename = "techutils-0.8.2+26.1.jar"
+filename = "techutils-0.8.3+26.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/hNoAJSm7/versions/N1hqAReo/techutils-0.8.2%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/hNoAJSm7/versions/7MC3PQ5f/techutils-0.8.3%2B26.1.jar"
 hash-format = "sha512"
-hash = "7cf07aee3079e3a5e7afdaa84951c989f9bc624cdc148dacdee70d25b56896c4243813fddeb3ee3939cd789d0a7b4da0c0fb7483bb0a64ec87705906cf1b3f73"
+hash = "c8ed6458dace110d525b0337d5a00f2f66a1eface088a85228c3ddbfa7757fa2839d94373e7f11e644e23a913362dd51e89d525899d4f24e4e73960e55edc6d0"
 
 [update]
 [update.modrinth]
 mod-id = "hNoAJSm7"
-version = "N1hqAReo"
+version = "7MC3PQ5f"

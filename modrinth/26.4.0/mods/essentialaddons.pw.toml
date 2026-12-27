@@ -1,12 +1,12 @@
 name = "EssentialAddons"
-filename = "EssentialAddons-2.7.0+26.4.jar.disabled"
+filename = "EssentialAddons-2.7.1+26.4.jar.disabled"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/3WQaouc1/versions/p25knRjJ/EssentialAddons-2.7.0%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/3WQaouc1/versions/pnww6djK/EssentialAddons-2.7.1%2B26.4.jar"
 hash-format = "sha512"
-hash = "d9b40799fa0456afd7dac0affa95ba41cc8f6030668de109307e398f39eb4235938cc336f4997647b6cd7cf3326a5507301ed7087064bee1dc3c2f9ea39a2757"
+hash = "0e7fcc0ad97d1ae6e84e94bccbe16822eca4410fac1a58c97844afc90e30d094babcb945c1556ac8d586c2f3e1ba4085316f351bce19014dd3e4be715e31887e"
 
 [update.modrinth]
 mod-id = "3WQaouc1"
-version = "p25knRjJ"
+version = "pnww6djK"

@@ -6,13 +6,23 @@ hash = "5858db3e1e2ad0c10f6a24c9aaae1fd48a84cbd6f195ee05bc700519bbf8f683"
 metafile = true
 
 [[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "0e093ed708bf6bb4268926e3663312dd125bb4c4fb312776d39fc11f8bf896e7"
+metafile = true
+
+[[files]]
+file = "mods/axiom.pw.toml"
+hash = "b27dac2fd5c91d067bea3d479dff970b29a7e8c021a9a0e93169613329aa9d8c"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "b374d47bbe29358e22c168e184b351011bd9b48b64231e01a926b8725cfeadab"
+hash = "9c7f846e83f55e1adb8c1f636982d9f3de60b3e1bce128beff6b489ab63d5906"
 metafile = true
 
 [[files]]
@@ -36,8 +46,18 @@ hash = "0d1dc3a4e60d9252540e5d1b60a7eec12ec311f2ebed3c7eeb7aaf14c7e7eccd"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "11d11bc24c995bada8b4fadd95c72387373f07df729fe930eb57bafac66c51b0"
+metafile = true
+
+[[files]]
 file = "mods/commandkeys.pw.toml"
 hash = "ca452157ae28412c33f1b263443b49828c80c6c63807783a1dbfd8680f883a46"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "88afd766d48dc5d7256bbaf3a6ce1bf74ff066917cd479e131a0d64714f733d6"
 metafile = true
 
 [[files]]
@@ -57,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/essentialaddons.pw.toml"
-hash = "77c9efc6c743322917148152e50f07ec245b08afcd03e5e52cc8c23015240bd7"
+hash = "448936d95d88c08793c7fc2259db67aebc60c86915f404cc15eb20ddcdabaca0"
 metafile = true
 
 [[files]]
@@ -83,6 +103,11 @@ metafile = true
 [[files]]
 file = "mods/forcecloseworldloadingscreen.pw.toml"
 hash = "857e387f1d48b4200e3510d56c7f236e735f0cd0b41ec4d7a9649959b1ba4c85"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "63e9a871aec39c4be75d00325936d68be93b9feb65466f5592704ea6c9422459"
 metafile = true
 
 [[files]]
@@ -151,6 +176,11 @@ hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
 metafile = true
 
 [[files]]
+file = "mods/nbt-autocomplete.pw.toml"
+hash = "f5d8613ced34476638e937165c29cf1639ad3cc5bf94e24b660c79e54e93ba8f"
+metafile = true
+
+[[files]]
 file = "mods/nbt-copy.pw.toml"
 hash = "abfaa2ee07bd72ce397ed6634349baad0254df8267e924dcb4370245d0dcdece"
 metafile = true
@@ -173,6 +203,16 @@ metafile = true
 [[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "eef33ef9cc89472f587c61c10f1155f13cb83c4849e126b3ae9f7619e7b6e172"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "a1326bd8187dc244e073abfffe460ea9c0d69885252d392a876229603228eec8"
+metafile = true
+
+[[files]]
+file = "mods/redstone-multimeter.pw.toml"
+hash = "bda1f7b3e1b20c21d0be57c7de799d490086f893ebd5c2dbbec4d876d9adec7d"
 metafile = true
 
 [[files]]
@@ -211,8 +251,23 @@ hash = "f14d2fd95bfa1b3e96a32478e5afa4a9b3610ba73e0d7421a7e74ba4df4b081a"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "2bcc000cbc32597fbbcab1a3e9709f1d4c509bc1f27c6bd4f6ae69f6a73241dd"
+metafile = true
+
+[[files]]
 file = "mods/syncmatica.pw.toml"
 hash = "0dc86e4e87b31827a5c63839c152da49ba2f73665f8526af36653af3abbf1da2"
+metafile = true
+
+[[files]]
+file = "mods/techutils.pw.toml"
+hash = "5fa58737907f503fe8d028af73fb01707b73d9aa1b9fe6b58525ba4c1b51e0f8"
+metafile = true
+
+[[files]]
+file = "mods/tweakermore.pw.toml"
+hash = "b1ff9b41711aa6ee5d886cf82a7a6f31245d7e00f7d0cfe5bd5f682b7f1cb492"
 metafile = true
 
 [[files]]
@@ -243,6 +298,11 @@ metafile = true
 [[files]]
 file = "mods/worldedit.pw.toml"
 hash = "9f795521a1ce9152a9a39dea5d9fc872f5548a2cffb9b26661a8ca620b9dbada"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "82ab906b13ddca91868dc285709222d775797d77fc60375ec3f0fa973c9e2526"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Fzzy Config"
+filename = "fzzy_config-0.7.7-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d4b9a298bb63a82ba2ca761b22886bf569940372"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10152244
+project-id = 1005914

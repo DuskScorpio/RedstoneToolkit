@@ -1,13 +1,13 @@
 name = "ModernFix-mVUS"
-filename = "modernfix-5.27.21-build.3.jar"
+filename = "modernfix-fabric-5.29.1-build.2-mc26.4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0cb1d5618e10a5d39e1676effec351500b78278c"
+hash = "eaa5b5b0740f20ec8cb42c10b98ace5f05753e18"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10269242
+file-id = 10604940
 project-id = 1367508

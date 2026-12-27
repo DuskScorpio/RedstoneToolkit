@@ -14,6 +14,7 @@
     - Axiom
     - CarpetGUI
     - ChunkDebug
+    - Continuity
     - Cubes Without Borders
     - EssentialAddons
     - EssentialClient
@@ -33,6 +34,7 @@
     - NBT Autocomplete
     - NBT Copy
     - No Chat Reports
+    - Redstone Multimeter Fabric
     - SchematicPreview
     - Sound Controller
     - Syncmatica
@@ -45,6 +47,7 @@
     - WorldEdit
     - WorldEdit CUI
     - WorldEdit Hang Fix
+    - ZConfig
 
 ## Changes
 
@@ -64,12 +67,15 @@
 - 1.21.1-26.3:
   - Axiom
 - 1.21.11-26.4:
-  - Mod Menu
-- 1.21.11-26.3:
   - ImmediatelyFast
+  - Mod Menu
+  - Optimized Block Entities [OBE]
 - 26.1.2-26.4:
   - Fabric API
-  - Optimized Block Entities [OBE]
+- 26.1.2-26.3:
+  - Concurrent Chunk Management Engine (Fabric)
+  - ModernFix-mVUS
+  - Technical Utilities
 - 1.20.6-1.21.1:
   - GugleCarpetAddition
 - 26.2-26.3:
@@ -78,7 +84,6 @@
   - YetAnotherCarpetAddition
 - 26.3:
   - Fast Noise
-  - ModernFix-mVUS
   - ViaFabricPlus
 - 26.4:
   - Carpet
@@ -86,3 +91,4 @@
   - Command Keys
   - Iris Shaders
   - Lithium
+  - spark

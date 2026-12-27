@@ -7,7 +7,7 @@ metafile = true
 
 [[files]]
 file = "mods/asyncparticles.pw.toml"
-hash = "0d6505ebe5ec8e536499e02dfb06ac55de106b3fc7034661fe0c065771bb18ed"
+hash = "f8b26a1979dee8951a69968b278e90943093fd02a0d28d6cde386816142d4181"
 metafile = true
 
 [[files]]
@@ -422,7 +422,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "003a71c9192358dbb23f5b13e13a1ccc3789cf0a6b55b68cf25de165c193a51c"
+hash = "4edb64535e4b809e8f05e68752487c49dfacc8af0f117a96bd30b857ec1eb3b8"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Particle Core"
+filename = "particle_core-0.3.3-26.4-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fddc5ad8577521345f0bd0b1b364b1a73a750dae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10153045
+project-id = 985426

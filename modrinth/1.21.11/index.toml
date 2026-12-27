@@ -267,7 +267,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "6bb9a0a739e89a0d1311f083ecee74ab39e975e55e7649e1d880e135adca43f0"
+hash = "9d2ffe4c8e1fe0c59121ea4f6fd2a8d2ac3794097ad652da301ccad4f52eee05"
 metafile = true
 
 [[files]]

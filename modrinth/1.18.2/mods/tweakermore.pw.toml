@@ -1,13 +1,13 @@
 name = "TweakerMore"
-filename = "tweakermore-v3.34.0-mc1.18.2.jar"
+filename = "tweakermore-v3.35.0-mc1.18.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/GBeCx05I/versions/epNjRqf2/tweakermore-v3.34.0-mc1.18.2.jar"
+url = "https://cdn.modrinth.com/data/GBeCx05I/versions/SVk93I3F/tweakermore-v3.35.0-mc1.18.2.jar"
 hash-format = "sha512"
-hash = "63ee449923c5b636332441a748ddb5292e46f93482c2d58f732fc3a1a7ca4001bc8f2a7939ed2cf9c89f81b9a63ff33a00148483e77933d134682e928a2cb17e"
+hash = "cebd8932c5a77908f60ea232b98b167a06470a39df5c5a750425c03b105231c366b6f36d2034de112f3210812948cafc1c6ccf2644d2019cf87cbec67b71b70b"
 
 [update]
 [update.modrinth]
 mod-id = "GBeCx05I"
-version = "epNjRqf2"
+version = "SVk93I3F"

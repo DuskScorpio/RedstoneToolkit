@@ -1,0 +1,12 @@
+name = "Redstone Multimeter Fabric"
+filename = "redstone-multimeter-fabric-mc26.4-1.17.0.jar.disabled"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/X6YTb3G1/versions/mu3sZg7o/redstone-multimeter-fabric-mc26.4-1.17.0.jar"
+hash-format = "sha512"
+hash = "6e7c70db815850cafecaa402f164224ee70be855c41220da76c72d9531bc9fe5a5c2b8c1da0fff690deb071ba534e5bd28d1a1870109a47effb9473c72087118"
+
+[update.modrinth]
+mod-id = "X6YTb3G1"
+version = "mu3sZg7o"

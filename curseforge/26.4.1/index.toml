@@ -6,13 +6,18 @@ hash = "e3bc23e95bab93264aac8a7305ea36afff849900a05668c4249010ae189ff065"
 metafile = true
 
 [[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "8848844c8ca717efe4cec7ba3ff445d4a2c1a0d851925578b0d689b4cf34c33a"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "118162d3abd2d95e152563aa5060fc848cdeca42444873489218006931fe3ed8"
 metafile = true
 
 [[files]]
 file = "mods/c2me.pw.toml"
-hash = "baf775e1ed395d84b02c3dc8c3c443fcb5e0b79324f885e1c4075e78fce17abd"
+hash = "f8e3ccbc528d82353afbb16239610d8e2c174da8160c23e486af374d6da8d76e"
 metafile = true
 
 [[files]]
@@ -21,8 +26,18 @@ hash = "0c664e6b169ec2d34714851812f1bc21cb894442e02f8e0dece9f0aad4186eb6"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "11d11bc24c995bada8b4fadd95c72387373f07df729fe930eb57bafac66c51b0"
+metafile = true
+
+[[files]]
 file = "mods/commandkeys.pw.toml"
 hash = "07f4b0811df0579b9a3d42b3dd87f9bb71af7ab73bc561379c0522f2e9c18cc9"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "1d15f0b1876a2fcd58b81f3a810f661f6715038d99a6cdd56828002b73974da5"
 metafile = true
 
 [[files]]
@@ -42,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "4035c7137fc6b3ede847d5b992b344ef5efd34101f0f180e752afc4919574f58"
+hash = "eea4a4c4e31f60f0224a30e6c4c9cf3c17c87ada533e45abc5da347d9746ebfa"
 metafile = true
 
 [[files]]
@@ -51,8 +66,13 @@ hash = "05aa342aa86fcb98660e9740e7eda7db6f73f86dcfcef7c0393741cc5ba3e86a"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "e43cdb2a1f242bb60f6fd812ce89ad87290f0b9d201c8f881a71e0fe04f7def8"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "828f0cbc58745f4a1dd2dc5b6578a1f21008e7481eed32f6ba54917f7416132c"
+hash = "e20e321242166ed9c9ab37952c2b5e7ab7dcce64569388a6793b59703d3f76ef"
 metafile = true
 
 [[files]]
@@ -82,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "6ae6a91ba68a3a51b21ef5f4384128b41f39c69cc763e899362cf5a7030bef4d"
+hash = "065f18227bf9f9d52414b09d20110a6c438b25188e01615e630b1b5202eba3ac"
 metafile = true
 
 [[files]]
@@ -91,8 +111,18 @@ hash = "1f459439d1544fc0936cbd2bb9ad3d516a4060a66b137d279f459258334226dc"
 metafile = true
 
 [[files]]
+file = "mods/nbt-autocomplete.pw.toml"
+hash = "6c22d4fd6de4cb21431ea2213efd31d89e2a7c7b934fc5fc8cde68d6544a937c"
+metafile = true
+
+[[files]]
+file = "mods/nbt-copy.pw.toml"
+hash = "c426f1d18df148717f9b4e1c675fd81f638134c09b7e846b9508b6fc4e377358"
+metafile = true
+
+[[files]]
 file = "mods/obe.pw.toml"
-hash = "04497b57f89dfca5c2b90b889f93f4554530add7581578014b9e43be6f0b487e"
+hash = "c6b64c2d6666fd246989ac862755f8e7c2059e85590f923348f3a6a6e0ea54c6"
 metafile = true
 
 [[files]]
@@ -103,6 +133,11 @@ metafile = true
 [[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "e965fe5e11c87733fc1edcc2d37fd25a7b27770e305c522707edbc625c4bd761"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "a1326bd8187dc244e073abfffe460ea9c0d69885252d392a876229603228eec8"
 metafile = true
 
 [[files]]
@@ -131,13 +166,23 @@ hash = "7ec4f8c0036ccdfe95dcde9308a95a41eb82691f7cf050493f1e2c4a90adc67d"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "7b2674e461486f1ee6ca35e8fc3f88459261853bb56fe82fad48e8782711f7e8"
+metafile = true
+
+[[files]]
 file = "mods/syncmatica.pw.toml"
 hash = "7028def15853571703ec4b8e51ee50b9322eba0fe267157718aa644c275b1b00"
 metafile = true
 
 [[files]]
+file = "mods/tweakermore.pw.toml"
+hash = "e019e4ca70c6895474d7468291605d0770eb5e22e6fc57f3b024407f4c4a9c87"
+metafile = true
+
+[[files]]
 file = "mods/viafabricplus.pw.toml"
-hash = "3e80e891c8b84fd4a7caaf74fac96f573a28f87f1818a10fd9c3b5dd4099f189"
+hash = "05d0f1c16c0e859b583c536bdefde98ff7dbd80ff98c24f1951e5c4bab933cf1"
 metafile = true
 
 [[files]]
