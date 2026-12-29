@@ -164,7 +164,7 @@ enabled_files:
     cf_slug: spark
   - mr_slug: syncmatica
     cf_slug: syncmatica
-  - mr_slug: techutils
+  - mr_slug: techutils # exact-pins malilib/litematica; overridden in fabric_loader_dependencies.json so newer MaLiLib/Litematica/MiniHUD/Tweakeroo stay (62b20a9, 98eeef9)
   - mr_slug: tweakermore
     cf_slug: tweakermore
   - mr_slug: tweakeroo
@@ -189,7 +189,7 @@ disabled_files:
   # Fixes
   - mr_slug: wecuifix
     version: "1.20.5 - 1.21.4"
-  - mr_slug: worldedit-hang-fix
+  - mr_slug: worldedit-hang-fix # v1.0.5-mc26.1.2 declares minecraft >=26.1 <26.2 while Modrinth tags 26.2-26.4; overridden in fabric_loader_dependencies.json
     cf_slug: worldedit-hang-fix
 
   # Libraries
@@ -252,7 +252,7 @@ disabled_files:
     version: "<1.17.1 || >1.17.1" # Does not work on 1.17.1
   - mr_slug: schematicpreview
     cf_slug: schematicpreview
-    version: ">=1.21.0"
+    version: ">=1.21.0" # 0.0.17+26.4 declares minecraft =26.4 while Modrinth tags 26.4.1; overridden in fabric_loader_dependencies.json
   - mr_slug: sound-controller
     cf_slug: sound-controller
   - mr_slug: viafabricplus
@@ -271,7 +271,7 @@ disabled_files:
   - mr_slug: unobtainable-blocks
   - mr_slug: worldedit
     cf_slug: worldedit
-  - mr_slug: worldedit-cui
+  - mr_slug: worldedit-cui # declares breaks worldedit 7.3.1-7.3.12-beta-02 (conflicts with 1.21.1 WorldEdit 7.3.8); overridden in fabric_loader_dependencies.json (3ebf263)
     cf_slug: worldeditcui-fabric
 
 resource_files:

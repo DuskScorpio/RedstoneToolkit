@@ -168,6 +168,9 @@ def main() -> None:
     folder_order = {folder: i for i, folder in enumerate(folders)}
     new_file_list_ids = newly_added_file_list_ids(base)
     removed_file_list_ids_set = removed_file_list_ids(base)
+    # Ignore comment/formatting-only edits to existing mod lines
+    added_file_list_ids = new_file_list_ids - removed_file_list_ids_set
+    removed_mods = removed_file_list_ids_set - new_file_list_ids
 
     news_added: list[str] = []
     news_folders: set[str] = set()
@@ -217,7 +220,7 @@ def main() -> None:
             and folder not in news_folders
         ):
             slug = filename.removesuffix(".pw.toml")
-            if not is_new_pack_mod(slug, [folder], new_file_list_ids):
+            if not is_new_pack_mod(slug, [folder], added_file_list_ids):
                 newly_compatible[folder].append(slug)
 
     added_paths_set = set(added_mod_paths)
@@ -247,7 +250,7 @@ def main() -> None:
             and folder not in news_folders
         ):
             slug = filename.removesuffix(".pw.toml")
-            if not is_new_pack_mod(slug, [folder], new_file_list_ids):
+            if not is_new_pack_mod(slug, [folder], added_file_list_ids):
                 mod_versions[slug].add(folder)
 
     updates: dict[tuple[int, int], list[str]] = defaultdict(list)
@@ -257,7 +260,7 @@ def main() -> None:
 
     out = ["## News", ""]
     out.extend(news_added)
-    for mod_id in sorted(new_file_list_ids):
+    for mod_id in sorted(added_file_list_ids):
         out.append(f"- Added {resolve_mod_name(mod_id, folders)}")
     if newly_compatible:
         out.append("- Added newly compatible mods to:")
@@ -267,7 +270,6 @@ def main() -> None:
                 out.append(f"    - {resolve_mod_name(slug, [folder])}")
     out += ["", "## Changes", ""]
     out.extend(changes_removed)
-    removed_mods = removed_file_list_ids_set - new_file_list_ids
     for mod_id in sorted(removed_mods):
         out.append(f"- Removed {resolve_mod_name(mod_id, folders)}")
     out += ["", "## Updates", ""]

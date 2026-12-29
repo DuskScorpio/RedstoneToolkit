@@ -11,6 +11,16 @@
         "litematica": "IGNORED",
         "malilib": "IGNORED"
       }
+    },
+    "worldedithangfix": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "schematicpreview": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
     }
   }
 }
