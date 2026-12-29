@@ -8,72 +8,30 @@
     - WorldEdit Hang Fix
   - 26.3:
     - WorldEdit Hang Fix
-  - 26.4:
-    - AppleSkin
-    - Auth Me
-    - Axiom
-    - CarpetGUI
-    - ChunkDebug
-    - Continuity
-    - Cubes Without Borders
-    - EssentialAddons
-    - EssentialClient
-    - FerriteCore
-    - GugleCarpetAddition
-    - Hold That Chunk V2
-    - IBCarpet
-    - Inv View
-    - Item Scroller
-    - kennytvs-epic-force-close-loading-screen-mod-for-fabric
-    - Krypton
-    - Litematica
-    - Litematica Server Paster
-    - MaLiLib
-    - MiniHUD
-    - ModernFix-mVUS
-    - NBT Autocomplete
-    - NBT Copy
-    - No Chat Reports
-    - Redstone Multimeter Fabric
-    - SchematicPreview
-    - Sound Controller
-    - Syncmatica
-    - Technical Utilities
-    - TweakerMore
-    - Tweakeroo
-    - Vanilla Keybind Manager
-    - ViaFabricPlus
-    - WikiRenderer
-    - WorldEdit
-    - WorldEdit CUI
-    - WorldEdit Hang Fix
-    - ZConfig
 
 ## Changes
 
+- Removed 26.4
 
 ## Updates
 
-- 1.16.5-26.4:
-  - Carpet TIS Addition
-  - Ixeris
 - 1.16.5-26.3:
+  - Carpet TIS Addition
   - Cubes Without Borders
+  - Ixeris
   - Litematica Server Paster
   - TweakerMore
   - Vanilla Keybind Manager
-- 1.21.1-26.4:
-  - Cloth Config API
 - 1.21.1-26.3:
   - Axiom
-- 1.21.11-26.4:
+  - Cloth Config API
+- 1.21.11-26.3:
   - ImmediatelyFast
   - Mod Menu
   - Optimized Block Entities [OBE]
-- 26.1.2-26.4:
-  - Fabric API
 - 26.1.2-26.3:
   - Concurrent Chunk Management Engine (Fabric)
+  - Fabric API
   - ModernFix-mVUS
   - Technical Utilities
 - 1.20.6-1.21.1:
@@ -85,10 +43,3 @@
 - 26.3:
   - Fast Noise
   - ViaFabricPlus
-- 26.4:
-  - Carpet
-  - clientcommands
-  - Command Keys
-  - Iris Shaders
-  - Lithium
-  - spark
